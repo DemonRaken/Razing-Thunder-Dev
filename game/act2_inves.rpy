@@ -12,9 +12,9 @@ init 3 python:
             
         # ]),
         mp_grandstands.name: AAI_ExamineArea(mp_grandstands.name, mp_grandstands.image, [
-            AAI_Hotspot(( 141, 377, 874, 316), "racetrack_inves_vip"),
-            AAI_Hotspot((367, 209, 507, 162), "racetrack_inves_railing"),
-            AAI_Hotspot((508, 733, 430, 166), "racetrack_inves_body"),
+            AAI_Hotspot(( 141, 377, 874, 316), "act2_inves_luxurybox"),
+            AAI_Hotspot((367, 209, 507, 162), "act2_inves_grandstands"),
+            #AAI_Hotspot((508, 733, 430, 166), "act2_inves_monitor"),
         ]),
         mp_lockers.name: AAI_ExamineArea(mp_lockers.name, mp_lockers.image, [
             AAI_Hotspot((36, 829, 397, 486), "lockers_inves_openlocker"),
@@ -53,14 +53,13 @@ label act2_main_inves_end:
     pause 2.0
     hide text
     $ aai_active = False
-    lt "I got quite a lot of evidence. I should hurry and have the police officers analyze what they can."
-    lt "Who knows when the inspector will finish with the questioning?"
+    tt "Where should I go next?"
     with fade
     jump act2_inves_complete
 
 label act2_main_inves_maptravel_mode:
     if len(aai_travel_left) == 0: # done all investigations
-        lt "Hm... seems like I looked everywhere worth checking. I'm ready now!"
+        tt "I think I explored a good chunk of the derby by now."
         jump act2_main_inves_end
         
     $ dossier_tab_control = "map"
@@ -105,30 +104,30 @@ label act2_generic_present_lucas_vicente:
     lu "Me neither..."
     #end
     return
-
 label act2_generic_present_renata_esteban:
     # Renata & Esteban
-    show rena smile
+    show est smile at slightright 
+    show rena smile at slightleft
+    with dissolve
     r "What, you're giving that to me?"
     t det neutral "No! I just wanted to ask what you think about it!"
     show rena smile2
     r "Lame."
     #end
     return
-
 label act2_generic_present_catalina:
     # Catalina
     t smile "Catalina, what do you think about this?"
-    show cata deadpan
+    show cata deadpan with dissolve
     c "I think I have better things to do than play 20 questions with you."
     tt "Can't say I didn't try..."
     #end
     return
-
 label act2_generic_present_enzo_medina:
     # Enzo & Medina
     show en yell at slightleft
     show me neutral at slightright
+    with dissolve
     en "Magnificent! Truly, one of it's kind! What an amazing discovery you've made here, my boy!"
     t det yell blush "R-Really?"
 
@@ -163,13 +162,10 @@ label act2_racetrack_inves:
             if ce_object in [dp_leo, de_mate]:
                 call racetrack1_presenting_mate
             else:
-                show vi smile2
-                v "Sorry kid, I don't know what you want me to say about that."
-                show lu neutral
-                lu "Me neither..."
+                call act2_generic_present_lucas_vicente
         elif aai_mode == "examine":
-            if mp_stables in aai_travel_left:
-                call act2_aai_examine(mp_stables)        
+            if mp_grandstands in aai_travel_left:
+                call act2_aai_examine(mp_grandstands)        
             else:
                 lt "I've already examined this area."
                 lt "I better {b}MOVE{/b} somewhere else instead."
@@ -259,32 +255,42 @@ label racetrack1:
     
     show lu smile
     lu "I don't mind. There's still time before the race begins."
+
     play music happy fadein 2.5
 
     $ dossier.add(dp_lucas)
     $ dossier.add(dp_vicente)
+    return
 
-label racetrack1_investigating:
-        # Grandstands
-        # Check=Seats
-        tt neutral "I read this derby can accommodate about 100,000 people. It'll probably get a lot more crowded in a few hours, once the main event starts."
-        # When checking again
-        tt aha "If I weren't working on a case, it'd be nice to kick back and just watch the races."
 
-        # Luxury Box
-        tt neutral closed "The luxury box. Us mortals who don't want to sell one of our kidneys are forbidden from entering."
-        tt aw smile "A café, air conditioning, binoculars, an all-you-can-eat buffet, and an amazing view of the racetrack… Those VIP spectators have everything they could want."
-
-        # When checking again
-        tt neutral "While those first-class seats are reserved for VIPs, the café and the buffet aren't off-limits to the public."
-        tt aw smile drop "I'm pretty sure whatever prices they're charging over there are way out of my wallet's league, though. I'll pass."
-
-        # Main Racetrack
-        # Monitor
-        tt neutral "A screen showing recordings of the racers. You can watch the jockeys here once they go out of sight, along with the current standings."
-        tt "Given the aerial footage, they probably use a drone to film it."
-        # When checking again
-        tt grin "Heh. It would be pretty funny if someone filmed everything on horseback, staying ahead of all the other jockeys. No one can keep up with the cameraman."
+label act2_inves_grandstands:
+    tt neutral "I read this derby can accommodate about 100,000 people. It'll probably get a lot more crowded in a few hours, once the main event starts."
+    return
+label act2_inves_grandstands_re:
+    # When checking again
+    tt aha "If I weren't working on a case, it'd be nice to kick back and just watch the races."
+    return
+label act2_inves_luxurybox:
+    # Luxury Box
+    tt neutral closed "The luxury box. Us mortals who don't want to sell one of our kidneys are forbidden from entering."
+    tt aw smile "A café, air conditioning, binoculars, an all-you-can-eat buffet, and an amazing view of the racetrack… Those VIP spectators have everything they could want."
+    return
+label act2_inves_luxurybox_re:
+    # When checking again
+    tt neutral "While those first-class seats are reserved for VIPs, the café and the buffet aren't off-limits to the public."
+    tt aw smile drop "I'm pretty sure whatever prices they're charging over there are way out of my wallet's league, though. I'll pass."
+    return
+label act2_inves_monitor:
+    # Main Racetrack
+    # Monitor
+    tt neutral "A screen showing recordings of the racers. You can watch the jockeys here once they go out of sight, along with the current standings."
+    tt "Given the aerial footage, they probably use a drone to film it."
+    return
+label act2_inves_monitor_re:
+    # When checking again
+    tt grin "Heh. It would be pretty funny if someone filmed everything on horseback, staying ahead of all the other jockeys. No one can keep up with the cameraman."
+    return
+        
 label racetrack1_presenting_mate:
         show vi angry
         v "Gonna have to turn you down, Antonio. On Lucas' behalf, that is!"
@@ -292,10 +298,12 @@ label racetrack1_presenting_mate:
         v "Can't let the jockey drink something weird before the race. I'll take the hit."
         show lu smile2
         lu "You just want to hog it for yourself."
+        return
 label racetrack1_topic1:
         t neutral "Know anything about the horses that keep collapsing mid-race?"
-
-        show lu neutral
+        show vi angry at slightright
+        show lu neutral at slightleft
+        with dissolve
         lu "A little. Me and the rest were all chasing the lead jockey back then."
         show lu frown
         lu "I remember seeing her horse collapse as we approached the finish line. There wasn't much time to react."
@@ -345,8 +353,11 @@ label racetrack1_topic1:
         show vi smile2
 
         v "Alas. We can only pray this gets resolved so the kids can ride as they should."
+        return
 label racetrack1_topic2:
-        show vi angry with dissolve
+        show lu neutral at slightleft
+        show vi angry at slightright
+        with dissolve
         v "Alright, young man. Spill the beans. Did the Moreno girl send you here to mess with Lucero?"
 
         t det yell "What—no! I wouldn't do something like that! It's horrible to hurt animals just to get an advantage."
@@ -401,6 +412,7 @@ label racetrack1_topic2:
         v "Could be the man just didn't agree with her methods and wanted none of it any longer."
 
         t aw neutral right "Is that so…?"
+        return
 label racetrack1_complete:
         show vi smile
         show lu neutral

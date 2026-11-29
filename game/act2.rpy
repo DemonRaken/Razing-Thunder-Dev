@@ -140,6 +140,9 @@ label paddock1:
         
         #label paddock1_investigating:
         label paddock1_topic1:
+            show rena neutral at slightleft
+            show est neutral at slightright
+            with dissolve
             t neutral "So you said Picaro is in good health, but do you know anything about the other jockeys' horses? Any idea why they keep collapsing…?"
             
             show rena angry with dissolve
