@@ -70,7 +70,7 @@ label act2_main_inves_maptravel_mode:
     if aai_travel not in aai_travel_left:
         lt "I don't have to do anything at [aai_travel.name]"
         jump act2_main_inves_maptravel_mode
-    lt "I know! I'll visit [aai_travel.name] next!"
+    tt "I know! I'll visit [aai_travel.name] next!"
     $ dossier_tab_control = "evidence"
     if aai_travel == mp_stables: # locations jump table
         jump act2_stables_inves
@@ -88,8 +88,8 @@ label act2_aai_examine(areaname):
         $ quick_menu = False
         while not act2_area_complete(areaname.name) and not aai_break:
             call screen aai_examine_allinone(areaname.name, actinvesexarea=act2_inves_examine_areas)
-        if act2_area_complete(areaname.name):
-            $ aai_investigated(areaname)
+        # if act2_area_complete(areaname.name):
+        #     $ aai_investigated(areaname)
         $ quick_menu = True
         return
 
@@ -141,21 +141,43 @@ label act2_generic_present_enzo_medina:
     #End
     return
 
+default act2_racetrack_inves_talk = set()
+# #default act2_inves_talks = {mp_grandstands: set(),
+#                             mp_lockers: set(),
+#                             mp_paddock: set(),
+#                             mp_stables: set()
+#                             }
+
 label act2_racetrack_inves:
     scene placeholder_granstands with fade
     stop music
+    
     $ callonce("racetrack1")
     while aai_active:
         call screen aai_main_menu
-         
+        hide vi 
+        hide lu 
         while aai_mode == "talk":
-            menu:
-                "Collapsing horses":
-                    call racetrack1_topic1
-                "Catalina Moreno":
-                    call racetrack1_topic2
-                "Close":
-                    $ aai_mode = None
+            if len(act2_racetrack_inves_talk) >= 2:
+                $ aai_investigated(mp_grandstands)
+                $ callonce ("racetrack1_complete")
+                lt "I am done here. I better {b}MOVE{/b} somewhere else instead."
+                $ aai_mode = None
+            else:
+                menu:
+                    n "Ask them about..."
+                    #set act2_racetrack_inves_talk
+                    "Collapsing horses":
+                        $ act2_racetrack_inves_talk.add("Topic 1")
+                        call racetrack1_topic1
+                        
+                    "Catalina Moreno":
+                        $ act2_racetrack_inves_talk.add("Topic 2")
+                        call racetrack1_topic2
+                    "Close":
+                        $ aai_mode = None
+            
+
         if aai_mode == "present":
             $ dossier_tab_control = "evidence"
             call screen dossier_ui
@@ -164,11 +186,11 @@ label act2_racetrack_inves:
             else:
                 call act2_generic_present_lucas_vicente
         elif aai_mode == "examine":
-            if mp_grandstands in aai_travel_left:
+            # if mp_grandstands in aai_travel_left:
                 call act2_aai_examine(mp_grandstands)        
-            else:
-                lt "I've already examined this area."
-                lt "I better {b}MOVE{/b} somewhere else instead."
+            # else:
+            #     lt "I've already examined this area."
+            #     lt "I better {b}MOVE{/b} somewhere else instead."
         elif aai_mode == "move":
             jump act2_main_inves_maptravel_mode
     return
@@ -416,6 +438,7 @@ label racetrack1_topic2:
 label racetrack1_complete:
         show vi smile
         show lu neutral
+        with dissolve
         v "Alright, we should get back to it. Lucero here is getting restless."
 
         t smile "Right, of course. Thank you two for your time."
@@ -425,7 +448,7 @@ label racetrack1_complete:
         
         tt neutral "The duo nods at me before going back to their business."
 
-        tt neutral closed "Alright, where to go next…?"
+        # tt neutral closed "Alright, where to go next…?"
         return
 
 label stables1_presenting:
