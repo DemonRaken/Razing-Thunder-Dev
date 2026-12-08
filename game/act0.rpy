@@ -93,6 +93,24 @@ label start2:
             call ending_sequence
     return
 
+default is_demo = False
+
 label demo:
+    #Super Summary Goes here of Act 1 & 2.
+    $ is_demo = True
+    #Activate Super Cheats
+    call cheat_get_all_evidence
+    jump act3
+    label demo_s1:
+        lt "I explored every nook and cranny of the derby."
+        lt "Sometime later, I began to wrap up my investigation..."
+        
+    call ce1
+    label demo_s2:
+        scene black
+        with fade
+        l "The killer is... you!"
+        n "To be continued."
     call ending_sequence
+    $ MainMenu(confirm=False)()      # return to main menu
     return

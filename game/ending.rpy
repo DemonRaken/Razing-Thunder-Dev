@@ -191,8 +191,10 @@ label ending_sequence:
     $ ending_skipped = False
     $ quick_menu = False
 
-    play music ending
-
+    if not is_demo:
+        play music ending
+    else:
+        play music embrace_offvo
     if ENDING_HORSE_SCALE > 0:
         show ctc_horse at ending_horse
 

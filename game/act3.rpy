@@ -157,7 +157,7 @@ label act3:
             tt "The whole thing is dismissed as an accident."
             tt "Was it really just a tragedy? Or was there a perpetrator behind his death?"
             tt "Now I will never know the answer... nor am I really bothered to keep track of what happened at the race next."
-            return
+            jump game_over
 label intervene:
     stop music fadeout 2.5
     t det yell "Wait a moment! This is no accident! It's murder."
@@ -532,6 +532,12 @@ label b4fall:
     tt det smile "First, I need to make a quick stop to the trainer lockers..."
     with fade
     lt smile "There. Now I'm dressed for the occasion. El Leopardo is on the case...!"
+    if is_demo:
+        call screen confirm(
+            message="Do you want to do the investigation?",
+            yes_action=Jump("act3_main_inves"),
+            no_action=Jump("demo_s1"))   
+
     jump act3_main_inves  
 
     
@@ -1436,6 +1442,8 @@ label act3_continue4:
             jump act3_continue5   
 
 label act3_continue5:
+    if is_demo:
+        jump demo_s2
     scene placeholder_granstands
     show me angry
     me "Hold it right there. I know what you're thinking..."
@@ -3096,7 +3104,8 @@ label act3_continue6:
 
         l "What happened to the race? Who really killed Vicente? I'll never get to know the truth now…"
         call game_over
-        return
+        #return
+
 
         #Game over.
     label choose_med:
