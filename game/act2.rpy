@@ -137,6 +137,7 @@ label paddock1:
         play music happy2 fadein 2.5
         $ dossier.add(dp_renata)
         $ dossier.add(dp_esteban)
+        return
         
         #label paddock1_investigating:
         label paddock1_topic1:
@@ -216,10 +217,13 @@ label paddock1:
             t "I see…"
 
             tt neutral right "I'd like to be as reassured as Esteban seems to be. But I wonder… Who actually performs these inspections? And how thorough are they, really? If there's room to manipulate the results, then…"
+            return
         label paddock1_topic2:
             t neutral "What can you tell me about Catalina?"
 
-            show rena yell2 with dissolve
+            show rena yell2 at slightleft
+            show est neutral at slightright 
+            with dissolve
 
             r "HER? That ice queen makes Elsa look warm and friendly! I can't stand her."
 
@@ -288,8 +292,9 @@ label paddock1:
             tt aw neutral drop "I can't say I'm thrilled about being treated like some disposable placeholder."
 
             tt neutral drop "Still, that's not what I came here for. As long as she leaves me to my own devices, this arrangement works in my favor."
+            return
         label paddock1_complete:    
-            show est smile     
+            show est smile with dissolve
             e "Oh, look at the time. We'd better wrap things up here, Renata."
 
             show rena angry with dissolve
@@ -327,6 +332,7 @@ label paddock1:
             tt neutral right "The two of them went back to resume the parade. Sponsors, huh...? Must be some kind of contractual obligation. I wonder how many other jockeys have to put up with that."
 
             tt aw neutral drop "I can't imagine Catalina being one of them, given what I've heard about her and her family's wealth. Ugh…"
+            return
 label stables1:
         scene placeholder_stables with fade
         # Only after moving areas once at least.
@@ -385,16 +391,18 @@ label stables1:
 
         tt "Who was that, anyway? I'd better ask before she starts ignoring me again."
         play music cata fadein 2.5
+        return
         
-        # label stables1_investigating:
-        #     # Investigation
-        #     # Stepladder
-        #     t neutral right "Looks like a sturdy step ladder. Maybe someone was changing a lightbulb?"
-        #     show cata neutral
-        #     c "It's just a regular ladder."
-        #     t det yell "No, no, see? It folds! That makes it the natural evolution of the standard ladder!"
-        #     show cata deadpan with dissolve
-        #     c "…"
+        label stables1_investigating:
+            # Investigation
+            # Stepladder
+            t neutral right "Looks like a sturdy step ladder. Maybe someone was changing a lightbulb?"
+            show cata neutral with dissolve
+            c "It's just a regular ladder."
+            t det yell "No, no, see? It folds! That makes it the natural evolution of the standard ladder!"
+            show cata deadpan with dissolve
+            c "…"
+            return
         label stables1_topic1:
             t neutral "Who were you talking to, Catalina? I could tell from a mile away you couldn't stand the sight of him."
             
@@ -456,6 +464,7 @@ label stables1:
 
             t neutral "Interesting…"
             $ dossier.add(dp_sebastian)
+            return
         label stables1_topic2:
             t neutral drop "I, uh… I heard some unsavory rumors going around."
             show cata surprise with dissolve
@@ -483,7 +492,7 @@ label stables1:
 
                 show cata angry
                 c "…If you've already made up your mind, there's not much more for me to say."
-                jump stables1_complete
+                return
             label rumors_no:
                 t neutral right "Rumors are just that. Rumors. I need solid evidence to back those claims. That's why I'm asking you directly."
 
@@ -491,7 +500,7 @@ label stables1:
                 c "…You're acting as if my word alone were indisputable proof."
 
                 t neutral "Well, it might not be, but it's reassuring to hear it from you nonetheless."
-                jump stables1_complete
+                return
          
         label stables1_complete:
             show cata frown with dissolve
@@ -538,7 +547,9 @@ label stables1:
 
             c "First off, no trainer of mine would wear recycled clothing. Second, I have no interest in letting you wear the clothes of a coward who quit. They've already been disposed of."
 
+            hide cata with dissolve
             tt what det drop "So much for that."
+            return
 label lockers1:
         scene placeholder_lockers
         with fade
@@ -650,33 +661,50 @@ label lockers1:
         play music enzo fadein 2.5
         $ dossier.add(dp_lorenzo)
         $ dossier.add(dp_medina)
-        label lockers1_investigating:
-            # Weighing Scale
-            tt neutral "A weighing scale used by the jockeys. They have to meet a specific weight requirement before competing."
+        return
+        label lockers1_investigating_lockers:
+            # # Weighing Scale
+            # tt neutral "A weighing scale used by the jockeys. They have to meet a specific weight requirement before competing."
 
-            # Recheck
-            tt smile "Let me test it out... 168 lbs. Yup, it's working properly."
-
-
+            # # Recheck
+            # tt smile "Let me test it out... 168 lbs. Yup, it's working properly."
+            if "act2_inves_locker_examine" in seen_once_labels:
+                call act2_inves_locker_re_examine
+            else:
+                $ callonce ("act2_inves_locker_examine")
+            return
+            
             # Lockers
+            label act2_inves_locker_examine:
             tt neutral "A row of lockers for the jockeys. Do they get assigned one, or can they just pick whichever one is available?"
-
-            # Recheck
+            return
+            label act2_inves_locker_re_examine:
+            # # Recheck
             tt det smile "We trainers have a separate locker room elsewhere. If it's empty, I might use it to transform into El Leopardo!"
 
             tt aw smile"…If the situation calls for it, anyway. But I doubt it."
-
-            # Riding Equipment
+            return
+        label lockers_inves_gear:
+            if "act2_inves_gear_examine" in seen_once_labels:
+                call act2_inves_gear_re_examine
+            else:
+                $ callonce ("act2_inves_gear_examine")
+            return
+            
+            label act2_inves_gear_examine:
+            # # Riding Equipment
             tt neutral right "Helmets, goggles, boots... Everything you'd need to stay safe on the track."
-
-            # Recheck
+            return
+            label act2_inves_gear_re_examine:
+            # # Recheck
             tt aha "Personally, I prefer going at it without a helmet. It's more stylish, and you can feel the wind... Such a rush."
+            return
         label lockers1_topic1:
             # The Razing Thunder Derby (Single Topic)
 
             t neutral "What can you tell me about the competition? What makes it so prestigious?"
 
-            show en yell
+            show en yell at left with dissolve
 
             en "My boy! Are those eyes of yours just for decoration? Have you not taken a single look around you?"
 
@@ -710,7 +738,8 @@ label lockers1:
 
             t aw smile drop "I-I'm good, thanks. Since you brought up betting, do you know anything about people running clandestine gambling operations based on the race results?"
 
-            show me smile3
+            show me smile3 at slightright
+            with dissolve
 
             me "Yes, Villarreal. Know anything about that? You love keeping your customers hooked on betting."
 
@@ -749,7 +778,7 @@ label lockers1:
 
             me "Tch…"
             return
-            jump lockers1_complete
+            
         label lockers1_complete:
             show en smile with dissolve
             en "Well now, I'm afraid I have quite a few matters that require my personal attention."
@@ -841,6 +870,7 @@ label lockers1:
             t what drop "There she goes…"
 
             tt neutral closed "I should give this a proper read when I get the chance. For now, I'll add it to my Dossier."
+            return
 label act2_inves_complete:
         with fade
         # Phone Call / Ringtone / something
