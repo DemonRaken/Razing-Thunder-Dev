@@ -15,7 +15,7 @@ define gui.name_text_outlines = [(1, "#8C4704", 0, 0)]
 
 ## Font Sizes
 define gui.text_size = 37  # Adjust for readability
-define gui.name_text_size = 48 # Names slightly larger
+define gui.name_text_size = 46 # Names slightly larger
 
 ## Name box customizations
 define gui.name_xpos = 0.005

@@ -3055,23 +3055,55 @@ translate spanish lockers1_complete_b39bf5b4:
 translate spanish act2_inves_complete_4087f9b4:
 
     # n "{i}*RING!*{/i}"
-    n ""
+    n "{i}*RING!*{/i}"
 
 # game/act2.rpy:1102
 translate spanish act2_inves_complete_8a46c210:
 
     # n "*Bleep!*"
-    n ""
+    n "*Bleep!*"
 
 # game/act2.rpy:1108
 translate spanish act2_inves_complete_6f8083b3:
 
     # n "*Beep.*"
-    n ""
+    n "*Beep.*"
 
 # game/act2.rpy:1117
 translate spanish act2_inves_complete_6f8083b3_1:
 
     # n "*Beep.*"
-    n ""
+    n "*Beep.*"
+
+# TODO: Translation updated at 2026-12-08 00:31
+
+# game/act2.rpy:679
+translate spanish act2_inves_locker_examine_674d4526:
+
+    # tt neutral "A row of lockers for the jockeys. Do they get assigned one, or can they just pick whichever one is available?"
+    tt neutral "Una fila de casilleros para los jinetes. ¿Les asignan uno o pueden elegir cualquiera que esté libre?"
+
+# game/act2.rpy:683
+translate spanish act2_inves_locker_re_examine_c509fa74:
+
+    # tt det smile "We trainers have a separate locker room elsewhere. If it's empty, I might use it to transform into El Leopardo!"
+    tt det smile "Los entrenadores tenemos un vestuario aparte en otro lado. Si está vacío, ¡podría usarlo para transformarme en El Leopardo!"
+
+# game/act2.rpy:685
+translate spanish act2_inves_locker_re_examine_aa3fd139:
+
+    # tt aw smile "…If the situation calls for it, anyway. But I doubt it."
+    tt aw smile "…Si la situación lo requiere, al menos. Pero dudo que pase."
+
+# game/act2.rpy:696
+translate spanish act2_inves_gear_examine_bcd2f8b2:
+
+    # tt neutral right "Helmets, goggles, boots... Everything you'd need to stay safe on the track."
+    tt neutral right "Cascos, anteojos, botas... Todo lo que necesitarías para protegerte en la pista."
+
+# game/act2.rpy:700
+translate spanish act2_inves_gear_re_examine_531d9597:
+
+    # tt aha "Personally, I prefer going at it without a helmet. It's more stylish, and you can feel the wind... Such a rush."
+    tt aha "Personalmente, prefiero andar sin casco. Se ve mejor, y podes sentir el viento... Es emocionante."
 

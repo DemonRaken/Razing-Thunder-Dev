@@ -910,3 +910,11 @@ translate spanish act1_83909c97:
     # tl "9:20 AM. \nPlaza."
     tl "9:20 AM. \nPlaza."
 
+# TODO: Translation updated at 2026-12-08 00:31
+
+# game/act1.rpy:50
+translate spanish act1_987ada85:
+
+    # l "I am El Leopardo!" with flash
+    l "Yo soy El Leopardo!" with flash
+

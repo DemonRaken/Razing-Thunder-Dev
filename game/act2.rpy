@@ -28,7 +28,7 @@
 
 label act2:
     $ dossier_enabled = True
-    scene placeholder_stables
+    scene placeholder_stables_act2
     with fade
     tl "9:40 AM.\nRazing Thunder Derby.\nStables."
     play music happy2 fadein 2.5
@@ -334,7 +334,7 @@ label paddock1:
             tt aw neutral drop "I can't imagine Catalina being one of them, given what I've heard about her and her family's wealth. Ugh…"
             return
 label stables1:
-        scene placeholder_stables with fade
+        scene placeholder_stables_act2 with fade
         # Only after moving areas once at least.
         stop music
         tl "Razing Thunder Derby.\n Stables."

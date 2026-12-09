@@ -4,7 +4,7 @@ label act3:
     label act3intro:
         scene placeholder_granstands
         with fade
-        tl "Razing Thunder Derby.\n Paddock. \n Evening."
+        tl "Razing Thunder Derby.\n Paddock. \n 11 AM."
         tt "Running at full speed, the gathering crowd immediately gets my attention. Following their gaze, I move past people to see what's got their attention…"
         tt "...and in that moment, the sense of dread that had been building up in my chest as I rushed over washes away, overcome by anger and disbelief."
 
@@ -13,7 +13,7 @@ label act3:
         with dissolve
         play music sad
 
-        tt "On the ground of the parade ring area lay the body of Vicente Ruiz, whom I had just spoken with not long ago, blood seeping from his head."
+        tt "On the ground infront of the grandstands lay the body of Vicente Ruiz, whom I had just spoken with not long ago, blood seeping from his head."
 
         t "What the hell…!?"
 
@@ -69,7 +69,7 @@ label act3:
 
         show en nervous2
 
-        en "Yes, I am aware that's your duty…! But see, the race is about to start in about thirty minutes…"
+        en "Yes, I am aware that's your duty…! But see, the race is about to start soon…"
 
         show me yell2
 
@@ -534,7 +534,7 @@ label b4fall:
     lt smile "There. Now I'm dressed for the occasion. El Leopardo is on the case...!"
     if is_demo:
         call screen confirm(
-            message="Do you want to do the investigation?",
+            message=("Do you want to do the investigation?"),
             yes_action=Jump("act3_main_inves"),
             no_action=Jump("demo_s1"))   
 
@@ -1179,7 +1179,7 @@ label act3_continue3:
     lt eh what "It's been several errors."
     lt neutral right "Hm... nothing in particular seems wrong, but that's because he's skimming over the details."
     lt neutral "I should press him and get a fuller picture of his version of events."
-    call cutin("cross_examination")
+    #call cutin("cross_examination")
 label vs_sebCE_3_loop hide:
     call CE_start
     call fx_interrogation

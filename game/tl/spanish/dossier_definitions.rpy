@@ -334,3 +334,11 @@ translate spanish strings:
     # game/dossier_definitions.rpy:289
     old "Renata's trainer. A disciplined, cordial, and professional person who presents himself as dependable and courteous."
     new "El entrenador de Renata. Una persona disciplinada, cordial y profesional que se presenta como alguien confiable y cortés."
+# TODO: Translation updated at 2026-12-08 20:41
+
+translate spanish strings:
+
+    # game/dossier_definitions.rpy:100
+    old "Paddock"
+    new "Paddock"
+

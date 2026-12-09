@@ -98,7 +98,7 @@ define mp_corridor = MapData(
 )
 
 define mp_paddock = MapData(
-    _("Parade Ring"),
+    _("Paddock"),
     "placeholder_paddock",  # Image file
     _("An area where horses are presented before the race, allowing spectators and jockeys to see them up close.")
 )

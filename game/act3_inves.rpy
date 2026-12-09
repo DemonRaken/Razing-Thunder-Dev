@@ -120,12 +120,12 @@ label act3_main_inves_maptravel_mode:
     $ dossier_tab_control = "map"
     call screen dossier_ui
     if aai_travel in aai_travel_done:
-        lt "I already went to [aai_travel.name]."
+        lt "I already went to [aai_travel.name!t]."
         jump act3_main_inves_maptravel_mode
     if aai_travel not in aai_travel_left:
-        lt "I don't have to do anything at [aai_travel.name]"
+        lt "I don't have to do anything at [aai_travel.name!t]"
         jump act3_main_inves_maptravel_mode
-    lt "I know! I'll visit [aai_travel.name] next!"
+    lt "I know! I'll visit [aai_travel.name!t] next!"
     $ dossier_tab_control = "evidence"
     if aai_travel == mp_stables: # locations jump table
         jump stables_inves
@@ -198,7 +198,7 @@ label stables_shovel:
 
 
 label stables_inves:
-    scene placeholder_stables
+    scene placeholder_stables_inves
     with fade
     lt "Hey Chispa. Hope you weren't feeling too lonely without me."
     lt "Wait... this place feels... off. Something's different."
@@ -609,7 +609,7 @@ label inves_complete:
         $ dossier.add(de_shovel)
         of "Take this copy of the shovel report."
         $ dossier.add(de_blooddrops)
-        of "Also, take this. It's a reportt on the blood you found."
+        of "Also, take this. It's a report on the blood you found."
         $ dossier.add(de_bodybag)
         of "Finally, here is a report on the bag you found."
         lt "Nothing on the clothes and notebook...? Well, it is far away from the crime scene."

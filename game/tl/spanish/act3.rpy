@@ -3,14 +3,14 @@
 # game/act3.rpy:7
 translate spanish act3intro_f7c7f074:
 
-    # tl "Razing Thunder Derby.\n Paddock. \n Evening."
-    tl "Derby Trueno Arrasador.\n Paddock. \n Atardecer."
+    # tl "Razing Thunder Derby.\n Paddock. \n 11 AM."
+    tl "Derby Trueno Arrasador.\n Paddock. \n 11 AM."
 
 # game/act3.rpy:8
 translate spanish act3intro_fd80db04:
 
     # tt "Running at full speed, the gathering crowd immediately gets my attention. Following their gaze, I move past people to see what's got their attention…"
-    tt "Corriendo a toda velocidad, la multitud que se arremolina me llama la atención de inmediato. Siguiendo sus miradas, me abro paso entre la gente para ver qué es lo que los tiene tan pendientes…"
+    tt "Corriendo a toda velocidad, la multitud que se amontona me llama la atención de inmediato. Siguiendo sus miradas, me abro paso entre la gente para ver qué es lo que los tiene tan preocupados..."
 
 # game/act3.rpy:9
 translate spanish act3intro_03df9118:
@@ -22,7 +22,7 @@ translate spanish act3intro_03df9118:
 translate spanish act3intro_97b9e330:
 
     # tt "On the ground of the parade ring area lay the body of Vicente Ruiz, whom I had just spoken with not long ago, blood seeping from his head."
-    tt "Tirado en el suelo de la zona del paddock yacía el cuerpo de Vicente Ruiz, con el que justo había hablado hace nada, con sangre manándole de la cabeza."
+    tt "Tirado en el suelo frente a las tribunas yacía el cuerpo de Vicente Ruiz, con el que justo había hablado hace nada, con sangre manándole de la cabeza."
 
 # game/act3.rpy:17
 translate spanish act3intro_13d3d5c0:
@@ -64,7 +64,7 @@ translate spanish act3intro_ce1ec7d2:
 translate spanish act3intro_fa027aca:
 
     # t "......he's dead. He's all bruised up, and his legs are bent in an unnatural way, too."
-    t "......está muerto. Está lleno de magulladuras, y además tiene las piernas dobladas en un ángulo antinatural."
+    t "......está muerto. Está lleno de moretones, y además tiene las piernas dobladas en un ángulo antinatural."
 
 # game/act3.rpy:33
 translate spanish act3intro_3e4e2d9c:
@@ -88,7 +88,7 @@ translate spanish act3intro_099220d7:
 translate spanish act3intro_97210682:
 
     # r "Woah- what the fuck is going on here!?"
-    r "¡Whoa- ¿qué carajo está pasando acá!?"
+    r "¡Wow- ¿qué mierda está pasando acá!?"
 
 # game/act3.rpy:46
 translate spanish act3intro_e5275adc:
@@ -100,7 +100,7 @@ translate spanish act3intro_e5275adc:
 translate spanish act3intro_42eb8cc1:
 
     # me "Everyone, back off. Now. I'm clearing the area, this is a crime scene."
-    me "Todos, aléjense. Ya. Estoy despejando la zona, esto es escena del crimen."
+    me "Todos, aléjense. Ya. Estoy despejando la zona, esto es una escena del crimen."
 
 # game/act3.rpy:57
 translate spanish act3intro_17287c94:
@@ -112,19 +112,19 @@ translate spanish act3intro_17287c94:
 translate spanish act3intro_f322922d:
 
     # en "Ah- it must be a misunderstanding, inspector!"
-    en "¡Ah- tiene que ser un malentendido, inspector!"
+    en "¡Ah- tiene que ser un malentendido, inspectora!"
 
 # game/act3.rpy:66
 translate spanish act3intro_24a00bbd:
 
     # me "I don't care how you try to spin it, that's a dead body. I'm having my people come in to secure the scene."
-    me "Me importa un carajo cómo intenten dar vuelta la cosa, hay un cadáver ahí. Voy a hacer venir a mi gente para asegurar la escena."
+    me "Me importa un carajo cómo intenten darle vuelta a las cosas, hay un cadáver ahí. Voy a hacer venir a mi gente para asegurar la escena."
 
 # game/act3.rpy:70
 translate spanish act3intro_0c7a3af9:
 
     # en "Yes, I am aware that's your duty…! But see, the race is about to start in about thirty minutes…"
-    en "Sí, sé que es su deber…! Pero fíjese que la carrera arranca en unos treinta minutos…"
+    en "Sí, sé que es su deber…! Pero fíjese que la carrera arranca pronto..."
 
 # game/act3.rpy:74
 translate spanish act3intro_6b757dcb:
@@ -136,7 +136,7 @@ translate spanish act3intro_6b757dcb:
 translate spanish act3intro_b0e69afd:
 
     # s "The wondrous host is quite serious. We really can't have yet another cancellation of the event."
-    s "El maravilloso anfitrión habla muy en serio. De verdad que no podemos permitirnos otra cancelación del evento."
+    s "Nuestro maravilloso anfitrión habla muy en serio. De verdad que no podemos permitirnos otra cancelación del evento."
 
 # game/act3.rpy:89
 translate spanish act3intro_3d6b6f4c:
@@ -160,7 +160,7 @@ translate spanish act3intro_e7fad1af:
 translate spanish act3intro_6641d862:
 
     # s "That would be concerning! But rest assured, I just asked a few people around here- they all said the same thing. This old fool- I mean, this man fell off the grandstands."
-    s "¡Eso sería preocupante! Pero quedate tranquilo, recién le pregunté a unos cuantos por acá y todos dijeron lo mismo. Este viejo loco... digo, este hombre, se cayó de las tribunas."
+    s "¡Eso sería preocupante! Pero quedese tranquila, recién le pregunté a unos cuantos por acá y todos dijeron lo mismo. Este viejo loco... digo, este señor se cayó de las tribunas."
 
 # game/act3.rpy:111
 translate spanish act3intro_8ad26f1d:
@@ -184,7 +184,7 @@ translate spanish act3intro_5d584f97:
 translate spanish act3intro_1f57417f:
 
     # tt "Only sparing him a glare, the inspector immediately begins questioning some of the nearby onlookers… who pretty much say the same thing."
-    tt "El inspector, tras clavarle una mirada fulminante, se pone a interrogar en el acto a unos espectadores de los alrededores… que prácticamente dicen lo mismo."
+    tt "La inspectora, tras clavarle una mirada fulminante, se pone a interrogar en el acto a unos espectadores de los alrededores… que prácticamente dicen lo mismo."
 
 # game/act3.rpy:122
 translate spanish act3intro_aef4b816:
@@ -214,7 +214,7 @@ translate spanish act3intro_dfe99871:
 translate spanish act3intro_f8c335cf:
 
     # tt "Whatever reinforcements the inspector could call, they'll arrive too late. By then, some evidence might be lost."
-    tt "Cualquier refuerzo que pueda pedir el inspector va a llegar tarde. Para entonces, puede que ya se haya perdido alguna prueba."
+    tt "Cualquier refuerzo que pueda pedir la inspectora va a llegar tarde. Para entonces, puede que ya se haya perdido alguna prueba."
 
 # game/act3.rpy:132
 translate spanish act3intro_723ec5b7:
@@ -238,7 +238,7 @@ translate spanish silent_8110b4bd:
 translate spanish silent_81b09163:
 
     # tt "Just as feared, the derby staff take away Vicente's body before inspector Medina can properly secure the crime scene."
-    tt "Tal como me temía, el personal del derby se lleva el cuerpo de Vicente antes de que el inspector Medina pueda asegurar bien la escena del crimen."
+    tt "Tal como me temía, el personal del derby se lleva el cuerpo de Vicente antes de que la inspectora Medina pueda asegurar bien la escena del crimen."
 
 # game/act3.rpy:146
 translate spanish silent_e2dc184e:
@@ -274,13 +274,13 @@ translate spanish intervene_14a9603e:
 translate spanish intervene_4d4883e7:
 
     # s "Hah? Wait a moment, y-you...! What are you doing-"
-    s "¿Eh? ¡Esperá un momento, v-vos…! ¿Qué estás haciendo…?"
+    s "¿Eh? ¡Esperá un momento, v-vos…! ¿Qué estás haciendo—"
 
 # game/act3.rpy:157
 translate spanish intervene_f66d363c:
 
     # s "I mean... what are you saying? Didn't you hear what all these people said already?"
-    s "O sea... ¿qué estás diciendo? ¿No escuchaste lo que ya dijo toda esta gente?"
+    s "Digo... ¿qué estás diciendo? ¿No escuchaste lo que ya dijo toda esta gente?"
 
 # game/act3.rpy:159
 translate spanish intervene_44f52d91:
@@ -352,7 +352,7 @@ translate spanish vs_seb_Testimony_6de910d4:
 translate spanish vs_seb_Testimony_f4a28e5d:
 
     # tt "Yes, actually. And I'm going to find the flaw in your words."
-    tt "Sí, de hecho. Y voy a encontrarle el error en tus palabras."
+    tt "Sí, de hecho. Y voy a encontrar el error en tus palabras."
 
 # game/act3.rpy:191
 translate spanish vs_sebCE_752731d7:
@@ -370,7 +370,7 @@ translate spanish vs_sebCE_d05e69c3:
 translate spanish vs_sebCE_7093bb5c:
 
     # s "I'm getting to it, you impatient dolt! Hmph..."
-    s "¡Ya voy a eso, boludo impaciente! Hmph..."
+    s "¡Ya voy a eso, cretino impaciente! Hmph..."
 
 # game/act3.rpy:200
 translate spanish vs_sebCE_2aa5c4d9:
@@ -436,13 +436,13 @@ translate spanish vs_sebCE_1491f22a:
 translate spanish vs_sebCE_1cdcaf9c:
 
     # t "Zero thoughts spared for the victim here.."
-    t "Ni un solo pensamiento para la víctima acá..."
+    t "Cero consideración por la víctima..."
 
 # game/act3.rpy:234
 translate spanish vs_sebCE_b7ae45b3:
 
     # tt "He won't budge from this until I throw some evidence at his face."
-    tt "No se va a bajar de esto hasta que le tire alguna prueba en la cara."
+    tt "No va a parar con esto hasta que le tire alguna prueba en la cara."
 
 # game/act3.rpy:235
 translate spanish vs_sebCE_99f44787:
@@ -454,7 +454,7 @@ translate spanish vs_sebCE_99f44787:
 translate spanish vs_sebCE_wrong_98de9b10:
 
     # t "This part of your testimony doesn't make a lick of sense, Sebastian!"
-    t "¡Esta parte de tu testimonio no tiene el menor sentido, Sebastián!"
+    t "¡Esta parte de tu testimonio no tiene sentido, Sebastián!"
 
 # game/act3.rpy:242
 translate spanish vs_sebCE_wrong_4ce099db:
@@ -472,13 +472,13 @@ translate spanish vs_sebCE_wrong_2c3ad820:
 translate spanish vs_sebCE_wrong_4c9e08e1:
 
     # s "I was afraid of this. It does seem like it's 'listen to stupid' o'clock right now."
-    s "Me lo temía. Parece que ahora es la hora de 'escuchar boludeces'."
+    s "Me lo temía. Parece que es la hora de 'escuchar boludeces'."
     
 # game/act3.rpy:245
 translate spanish vs_sebCE_wrong_07d56f07:
 
     # t "Gah!!"
-    t "¡Gah!!"
+    t "¡¡Gah!!"
 
 # game/act3.rpy:247
 translate spanish vs_sebCE_wrong_ae0874da:
@@ -724,7 +724,7 @@ translate spanish whilefall_3f7fd331:
 translate spanish b4fall_3b370edc:
 
     # t "What if he was struck on the back of the head before he ever went over the railing?"
-    t "¿Y si lo golpearon en la nuca antes de que siquiera pasara por encima de la baranda?"
+    t "¿Y si lo golpearon detrás de la cabeza antes de que siquiera pasará por encima de la baranda?"
 
 # game/act3.rpy:335
 translate spanish b4fall_b376df04:
@@ -772,7 +772,7 @@ translate spanish b4fall_7882a557:
 translate spanish b4fall_a4e71787:
 
     # tt "...but this is no time to be resting. I have to find out as much as I can. Who knows what other crap that guy Castillo will try to pull off?"
-    tt "...pero no es momento de quedarse de brazos cruzados. Tengo que averiguar todo lo que pueda. ¿Quién sabe qué otra boludez va a intentar hacer ese tal Castillo?"
+    tt "...pero no es momento de quedarse de brazos cruzados. Tengo que averiguar todo lo que pueda. ¿Quién sabe qué más va a intentar hacer ese tal Castillo?"
 
 # game/act3.rpy:349
 translate spanish b4fall_dbb90964:
@@ -868,7 +868,7 @@ translate spanish stables_inves_7e984cb2:
 translate spanish stables_inves_8aa6954c:
 
     # lt "Wait... this place feels... off. Something's different."
-    lt "Esperá... este lugar me da mala espina. Algo es distinto."
+    lt "Esperá... este lugar me da mala espina. Algo se siente diferente."
 
 # game/act3.rpy:395
 translate spanish stables_blood_94df5d26:
@@ -952,7 +952,7 @@ translate spanish stables_shovel_8d363d69:
 translate spanish stables_shovel_9d23fd74:
 
     # lt "...I should have one of the inspector's subordinates run tests on it right away."
-    lt "...debería pedirle a uno de los subalternos del inspector que le haga unos análisis de una."
+    lt "...debería pedirle a uno de los subordinados de la inspectora que le haga unos análisis de una."
 
 # game/act3.rpy:420
 translate spanish stables_shovel_4d16afb1:
@@ -1072,7 +1072,7 @@ translate spanish lockers_inves_1e117d19:
 translate spanish lockers_inves_556635a6:
 
     # lt "...! Oh yeah! That's Lucas' horse! But why is $5,000 written next to it...?"
-    lt "...¡Ah, cierto! ¡Es el caballo de Lucas! Pero, ¿por qué tiene escrito $5.000 al lado...?"
+    lt "¡...! ¡Ah, cierto! ¡Es el caballo de Lucas! Pero, ¿por qué tiene escrito $5.000 al lado...?"
 
 # game/act3.rpy:452
 translate spanish lockers_inves_6873334b:
@@ -1317,7 +1317,7 @@ translate spanish breakroom_inves_6c2f02a1:
 translate spanish breakroom_inves_db6a1328:
 
     # lt "...! Hey, there's a black bag underneath all this. It's been crumpled up, too."
-    lt "¡¿Eh?! Che, hay una bolsa negra debajo de todo esto. Y además está hecha un bollo."
+    lt "¡...! Eu, hay una bolsa negra debajo de todo esto. Y además está hecha un bollo."
 
 # game/act3.rpy:541
 translate spanish breakroom_inves_86eac674:
@@ -1503,7 +1503,7 @@ translate spanish inves_complete_5cf5015c:
 translate spanish ce1_e60171ca:
 
     # lt "I rush all the way over here. The inspector is surrounded by officers, Castillo's underlings, and the jockeys..."
-    lt "Vengo corriendo hasta acá. La inspectora está rodeada de policías, los secuaces de Castillo y los jóqueis..."
+    lt "Vengo corriendo hasta acá. La inspectora está rodeada de policías, los secuaces de Castillo y los jockeys..."
 
 # game/act3.rpy:595
 translate spanish ce1_a0e75410:
@@ -1574,7 +1574,7 @@ translate spanish ce1_35cd5e37:
 translate spanish ce1_277b03eb:
 
     # r "Yo. What's this freak's deal?"
-    r "Yo. ¿Qué onda con este freak?"
+    r "Eu. ¿Qué onda con este fenómeno?"
 
 # game/act3.rpy:619
 translate spanish ce1_3784857a:
@@ -1628,7 +1628,7 @@ translate spanish ce1_62857733:
 translate spanish ce1_284d6e2b:
 
     # s "The answers? Don't kid yourself! What would a masked freak like you know?"
-    s "¿Las respuestas? ¡No se haga el gracioso! ¿Qué va a saber un freak enmascarado como vos?"
+    s "¿Las respuestas? ¡No se haga el gracioso! ¿Qué va a saber un fenómeno enmascarado como vos?"
 
 # game/act3.rpy:640
 translate spanish ce1_1dc96a11:
@@ -1682,7 +1682,7 @@ translate spanish ce1_e131aed2:
 translate spanish ce1_0baad2fc:
 
     # s "Yes, yes. Allow me to enlighten you."
-    s "Sí, sí. Permítame ilustrarlo."
+    s "Sí, sí. Permítame explicarselo."
 
 # game/act3.rpy:666
 translate spanish vs_sebCE2_ca82f719:
@@ -1700,7 +1700,7 @@ translate spanish vs_sebCE2_e08839d1:
 translate spanish vs_sebCE2_65bdacde:
 
     # s "We all saw him prodding and standing near the body."
-    s "Todos lo vimos tocando y parado cerca del cuerpo."
+    s "Todos lo vimos parado cerca del cuerpo, hurgando."
 
 # game/act3.rpy:669
 translate spanish vs_sebCE2_493a6318:
@@ -1808,13 +1808,13 @@ translate spanish vs_sebCE2_237d2e3b:
 translate spanish vs_sebCE2_cfedce39:
 
     # s "I'm getting there, mask freak! Stop interrupting me."
-    s "¡Ya voy a eso, freak de la máscara! Dejame de interrumpirme."
+    s "¡Ya voy a eso, fenómeno de la máscara! Dejame de interrumpirme."
 
 # game/act3.rpy:708
 translate spanish vs_sebCE2_65bdacde_1:
 
     # s "We all saw him prodding and standing near the body."
-    s "Todos lo vimos tocando y parado cerca del cuerpo."
+    s "Todos lo vimos parado cerca del cuerpo, hurgando."
 
 # game/act3.rpy:714
 translate spanish vs_sebCE2_96374245:
@@ -1952,7 +1952,7 @@ translate spanish act3_continue2_5f2c277c:
 translate spanish act3_continue2_a2aae464:
 
     # l "...where he landed at the parade ring, right where the body was found. Did I get that right?"
-    l "...donde cayó al anillo de presentación, justo donde encontraron el cuerpo. ¿Entendí bien?"
+    l "...donde terminó cayendo en la pista de tierra de abajo, justo donde encontraron el cuerpo. ¿Entendí bien?"
 
 # game/act3.rpy:776
 translate spanish act3_continue2_f791cbee:
@@ -2035,7 +2035,7 @@ translate spanish act3_continue2_722ed750:
 translate spanish act3_continue2_4493c3fa:
 
     # l "Forensics examined the area thoroughly. Even if someone wipes away the blood, luminol can still react with the traces left behind, revealing what the naked eye can't see."
-    l "La forense examinó la zona a fondo. Aunque alguien limpie la sangre, el luminol sigue reaccionando con los rastros que quedan, revelando lo que el ojo humano no puede ver."
+    l "El equipo forense examinó la zona a fondo. Aunque alguien limpie la sangre, el luminol sigue reaccionando con los rastros que quedan, revelando lo que el ojo humano no puede ver."
 
 # game/act3.rpy:804
 translate spanish act3_continue2_6c3383b3:
@@ -2071,7 +2071,7 @@ translate spanish act3_continue2_a4777037:
 translate spanish act3_continue2_5f2e8a10:
 
     # me "Forensics confirmed the blood is a match. There's no doubt about it."
-    me "La forense confirmó que la sangre coincide. No hay duda al respecto."
+    me "El equipo forense confirmó que la sangre coincide. No hay duda al respecto."
 
 # game/act3.rpy:816
 translate spanish act3_continue2_6ca5fcd2:
@@ -2095,13 +2095,13 @@ translate spanish act3_continue2_f758b269:
 translate spanish vs_sebCE_3_6894f995:
 
     # s "Fine then, I admit it. That old crook died at the stables."
-    s "Está bien, lo admito. Ese viejo estafador murió en los establos."
+    s "Está bien, lo admito. Ese viejo sinvergüenza murió en los establos."
 
 # game/act3.rpy:831
 translate spanish vs_sebCE_3_a1a9bfc7:
 
     # s "That still doesn't clear the country bumpkin's name!"
-    s "¡Eso no limpia el nombre del patán del campo!"
+    s "¡Eso no limpia el nombre del pueblerino!"
 
 # game/act3.rpy:832
 translate spanish vs_sebCE_3_b7252f7a:
@@ -2143,7 +2143,7 @@ translate spanish vs_sebCE_3_7f0da948:
 translate spanish vs_sebCE_3_6894f995_1:
 
     # s "Fine then, I admit it. That old crook died at the stables."
-    s "Está bien, lo admito. Ese viejo estafador murió en los establos."
+    s "Está bien, lo admito. Ese viejo sinvergüenza murió en los establos."
 
 # game/act3.rpy:849
 translate spanish vs_sebCE_3_c8b4aa23:
@@ -2161,7 +2161,7 @@ translate spanish vs_sebCE_3_b799eca2:
 translate spanish vs_sebCE_3_a1a9bfc7_1:
 
     # s "That still doesn't clear the country bumpkin's name!"
-    s "¡Eso no limpia el nombre del patán del campo!"
+    s "¡Eso no limpia el nombre del pueblerino!"
 
 # game/act3.rpy:858
 translate spanish vs_sebCE_3_dc54d741:
@@ -2275,7 +2275,7 @@ translate spanish vs_sebCE_3_17a614fc:
 translate spanish vs_sebCE_3_54cc21a2:
 
     # lt "Parts of his explanation are too vague. I should press for details."
-    lt "Partes de su explicación son demasiado vagas. Debería presionar por los detalles."
+    lt "Partes de su explicación son demasiado vagas. Debería presionarlo por más detalles."
 
 # game/act3.rpy:899
 translate spanish vs_sebCE_3_c4503568:
@@ -2413,7 +2413,7 @@ translate spanish act3_continue4_82b04cca:
 translate spanish act3_continue4_bed55546:
 
     # l "Mr. Villareal, security has been tightened considerably since the horse collapse incident, correct?"
-    l "Señor Villareal, la seguridad se ha reforzado considerablemente desde el incidente del colapso del caballo, ¿correcto?"
+    l "Señor Villareal, la seguridad se ha reforzado considerablemente desde los incidentes de caballos colapsando, ¿correcto?"
 
 # game/act3.rpy:957
 translate spanish act3_continue4_6435217b:
@@ -2485,7 +2485,7 @@ translate spanish act3_continue4_0a4948f9:
 translate spanish act3_continue4_5023c171:
 
     # me "Got some news. Castillo's men finally 'fessed up. Two of them hid the body bag in the break room. On their boss' orders, of course."
-    me "Tengo noticias. Los hombres de Castillo finalmente cantaron. Dos de ellos ocultaron la bolsa para cadáveres en la sala de descanso. Por orden de su jefe, por supuesto."
+    me "Tengo noticias. Los hombres de Castillo finalmente hablaron. Dos de ellos ocultaron la bolsa para cadáveres en la sala de descanso. Por orden de su jefe, por supuesto."
 
 # game/act3.rpy:986
 translate spanish act3_continue4_75bf3fe4:
@@ -3439,7 +3439,7 @@ translate spanish bigCE_Lucas_2bc4253c:
 translate spanish bigCE_Lucas_cadece5f:
 
     # me "...! Aren't these all the horses that collapsed before their races?"
-    me "...! ¿No son estos todos los caballos que colapsaron antes de sus carreras?"
+    me "¡...! ¿No son estos todos los caballos que colapsaron antes de sus carreras?"
 
 # game/act3.rpy:1355
 translate spanish bigCE_Lucas_b490bd3c:
@@ -5694,7 +5694,7 @@ translate spanish choose_este_909c65d0:
 translate spanish choose_este_13b8bad3:
 
     # r "Always gotta be a fucking contrarian..."
-    r "Siempre tenés que ser la puta contraria..."
+    r "Siempre tenés que llevar la contraria..."
 
 # game/act3.rpy:2284
 translate spanish choose_este_cae685c2:
@@ -5976,7 +5976,7 @@ translate spanish choose_este_89d3a990:
 translate spanish choose_este_ad9d9087:
 
     # r "What the fuck, man?"
-    r "¿Qué carajo, boludo?"
+    r "¿Qué carajo, chabón?"
 
 # game/act3.rpy:2386
 translate spanish reconsider_5984984f:
@@ -5988,7 +5988,7 @@ translate spanish reconsider_5984984f:
 translate spanish reconsider_da8a0e51:
 
     # r "Give me a break! I didn't do shit! I told you I was at the café!"
-    r "¡No me jodas! ¡Yo no hice ninguna puta cosa! ¡Les dije que estaba en el café!"
+    r "¡No me jodas! ¡Yo no hice nada! ¡Les dije que estaba en el café!"
 
 # game/act3.rpy:2392
 translate spanish reconsider_beac634c:
@@ -8105,7 +8105,7 @@ translate spanish Epilogue_66998e52:
 translate spanish Epilogue_2917a65c:
 
     # t "...! Help you...? I mean, yes, coming right away!"
-    t "...! ¿Ayudarte...? O sea, sí, ¡voy enseguida!"
+    t "¡...! ¿Ayudarte...? Digo, sí, ¡voy enseguida!"
 
 # game/act3.rpy:3434
 translate spanish EpilogueNarration_6822385a:
@@ -8451,7 +8451,7 @@ translate spanish strings:
 
     # game/act3.rpy:137
     old "Stay quiet and watch things play out."
-    new "Quedarme callado y ver en qué queda."
+    new "Quedarme callado y ver que pasa."
 
     # game/act3.rpy:297
     old "Before falling."
@@ -8467,7 +8467,7 @@ translate spanish strings:
 
     # game/act3.rpy:478
     old "Pretend to be room service."
-    new "Hacerme pasar por servicio de habitaciones."
+    new "Hacerme pasar por servicio a la habitación."
 
     # game/act3.rpy:480
     old "Make them think there's a fire."
@@ -9287,161 +9287,1550 @@ translate spanish strings:
 translate spanish intervene_6b89a902:
 
     # t det yell "Wait a moment! This is no accident! It's murder."
-    t det yell ""
+    t det yell "¡Esperen un momento! ¡Esto no es un accidente! Es un asesinato."
 
 # game/act3.rpy:169
 translate spanish intervene_4cbd2869:
 
     # tt what det neutral "Hmph. Surprised I'm still hanging around...?"
-    tt what det neutral ""
+    tt what det neutral "Hmph. ¿Te sorprende que todavía ande por acá...?"
 
 # game/act3.rpy:171
 translate spanish intervene_edde665e:
 
     # t det neutral "I did. But that doesn't make it an accident."
-    t det neutral ""
+    t det neutral "Sí escuche. Pero eso no lo convierte en un accidente."
 
 # game/act3.rpy:257
 translate spanish vs_sebCE_e2b112a3:
 
     # tt "Zero thoughts spared for the victim here.."
-    tt ""
+    tt "Ni un pensamiento para la víctima, che..."
 
 # game/act3.rpy:459
 translate spanish whilefall_c04ee950:
 
     # t neutral drop "A-All very good points...!"
-    t neutral drop ""
+    t neutral drop "¡T-Todos puntos muy válidos...!"
 
 # game/act3.rpy:494
 translate spanish b4fall_8cc7a192:
 
     # tt aw neutral drop "The inspector is taking everyone back to the main racetrack. \nWhew, that was a close one..."
-    tt aw neutral drop ""
+    tt aw neutral drop "La inspectora está llevando a todos de vuelta a la pista principal.\nUf, eso estuvo cerca..."
 
 # game/act3.rpy:495
 translate spanish b4fall_2504030a:
 
     # tt det neutral "...but this is no time to be resting. I have to find out as much as I can. Who knows what other crap that guy Castillo will try to pull off?"
-    tt det neutral ""
+    tt det neutral "...pero no es momento de descansar. Tengo que averiguar todo lo que pueda. ¿Quién sabe qué más va a intentar ese tipo Castillo?"
 
 # game/act3.rpy:496
 translate spanish b4fall_6429b474:
 
     # tt det smile "First, I need to make a quick stop to the trainer lockers..."
-    tt det smile ""
+    tt det smile "Primero, tengo que hacer una parada rápida en los casilleros de los entrenadores..."
 
 # game/act3.rpy:766
 translate spanish ce1_4c1061a0:
 
     # l neutral "This is no game. This is a matter of life and death, and you're trying to look the other way!"
-    l neutral ""
+    l neutral "Esto no es un juego. Es un asunto de vida o muerte, ¡y usted está tratando de mirar para otro lado!"
 
 # game/act3.rpy:790
 translate spanish ce1_8f42b574:
 
     # l smile "Ah, but would you still say the same if I offered you the answers to this case?"
-    l smile ""
+    l smile "Ah, pero ¿diría lo mismo si le ofreciera las respuestas de este caso?"
 
 # game/act3.rpy:795
 translate spanish ce1_404ee7b2:
 
     # l neutral "Quite a lot, actually, Mr. Castillo. For instance, I know you have a habit of siccing your men on people who inconvenience you."
-    l neutral ""
+    l neutral "Bastante, en realidad, señor Castillo. Por ejemplo, sé que tiene la costumbre de mandar a sus hombres contra la gente que le molesta."
 
 # game/act3.rpy:813
 translate spanish ce1_aff17af1:
 
     # lt eh neutral "If it's coming from this guy, I seriously doubt it..."
-    lt eh neutral ""
+    lt eh neutral "Si viene de este tipo, lo dudo mucho..."
 
 # game/act3.rpy:818
 translate spanish ce1_5e2701f7:
 
     # l yell "Say whaaaaaat!?"
-    l yell ""
+    l yell "¡¿Dijiste quééééé!?"
 
 # game/act3.rpy:885
 translate spanish vs_sebCE2_1f9bf0a1:
 
     # l eh neutral drop "My- *cough* what is so questionable about that young man's appearance?"
-    l eh neutral drop ""
+    l eh neutral drop "Mi- *tos* ¿qué tiene de cuestionable la apariencia de ese joven?"
 
 # game/act3.rpy:890
 translate spanish vs_sebCE2_2d7faf56:
 
     # lt yell "I'm not taking fashion advice from the guy wearing two rolexs on his arm!"
-    lt yell ""
+    lt yell "¡No voy a aceptar consejos de moda del tipo que lleva dos Rolex en el brazo!"
 
 # game/act3.rpy:902
 translate spanish vs_sebCE2_06dfb7b3:
 
     # lt neutral "What makes you so sure about that?"
-    lt neutral ""
+    lt neutral "¿Qué te hace estar tan seguro de eso?"
 
 # game/act3.rpy:915
 translate spanish vs_sebCE2_77019a17:
 
     # l grin closed "Uh... perhaps he was just trying to help the downed man?"
-    l grin closed ""
+    l grin closed "Eh... ¿quizás solo estaba tratando de ayudar al hombre caído?"
 
 # game/act3.rpy:920
 translate spanish vs_sebCE2_64357a18:
 
     # lt closed drop "I do know some first aid..."
-    lt closed drop ""
+    lt closed drop "Sé un poco de primeros auxilios..."
 
 # game/act3.rpy:931
 translate spanish vs_sebCE2_3736bf5f:
 
     # l yell "It's a bit of a stretch to label him a murderer just for that!"
-    l yell ""
+    l yell "¡Es un poco exagerado tacharlo de asesino solo por eso!"
 
 # game/act3.rpy:936
 translate spanish vs_sebCE2_148b2421:
 
     # lt closed drop "I don't know if I'll be so lucky twice if I end up there again. "
-    lt closed drop ""
+    lt closed drop "No sé si voy a tener tanta suerte dos veces si termino ahí de nuevo."
 
 # game/act3.rpy:951
 translate spanish vs_sebCE2_32a3cdda:
 
     # l neutral "He dropped him right after the attack?"
-    l neutral ""
+    l neutral "¿Lo soltó justo después del ataque?"
 
 # game/act3.rpy:959
 translate spanish vs_sebCE2_ee0fe339:
 
     # l eh what "...the victim."
-    l eh what ""
+    l eh what "...la víctima."
 
 # game/act3.rpy:965
 translate spanish vs_sebCE2_22cc3101:
 
     # lt think closed "I will when you stop contradicting yourself over and over."
-    lt think closed ""
+    lt think closed "Lo haré cuando dejes de contradecirte una y otra vez."
 
 # game/act3.rpy:983
 translate spanish vs_sebCE_wrong2_27925fe0:
 
     # l yell "Mr. Castillo, you have made a serious mistake in your testimony!"
-    l yell ""
+    l yell "¡Señor Castillo, cometió un error grave en su testimonio!"
 
 # game/act3.rpy:988
 translate spanish vs_sebCE_wrong2_38b67ba3:
 
     # l closed drop "Ugh...!"
-    l closed drop ""
+    l closed drop "¡Ugh...!"
 
 # game/act3.rpy:1076
 translate spanish act3_continue2_9beeab0a:
 
     # l "Yet they found no traces of blood on the railing or the ground beneath the spot where the victim supposedly fell from."
-    l ""
+    l "Sin embargo, no encontraron rastros de sangre en la baranda ni en el suelo debajo del lugar desde donde supuestamente cayó la víctima."
 
 # game/act3.rpy:1408
 translate spanish bigCE_loop_8e1eb4ed:
 
     # lt "I wonder if there's anything off about these alibis. Let's find out."
-    lt ""
+    lt "Me pregunto si hay algo raro en estas coartadas. Vamos a averiguarlo."
 
+# TODO: Translation updated at 2026-12-08 00:31
+
+# game/act3.rpy:239
+translate spanish vs_sebCE_994f2cca:
+
+    # t neutral "Why are you so sure about that?"
+    t neutral "¿Por qué estás tan seguro de eso?"
+
+# game/act3.rpy:251
+translate spanish vs_sebCE_43b773bb:
+
+    # t neutral "Would a fall from that height actually kill him?"
+    t neutral "¿Una caída desde esa altura realmente lo mataría?"
+
+# game/act3.rpy:266
+translate spanish vs_sebCE_2c9f1619:
+
+    # t neutral "And you're sure those injuries were all caused by the fall?"
+    t neutral "¿Y estás seguro de que todas esas heridas las provocó la caída?"
+
+# game/act3.rpy:270
+translate spanish vs_sebCE_2f6e3b76:
+
+    # tt neutral closed "Hold on... Is that really the case? Something about his injuries doesn't add up." with flash
+    tt neutral closed "Pará... ¿Será realmente así? Algo en sus heridas no cierra." with flash
+
+# game/act3.rpy:281
+translate spanish vs_sebCE_152d6416:
+
+    # t det yell "I think you're jumping the gun a bit, trying to clean up so fast!"
+    t det yell "¡Me parece que te estás apurando un poco, queriendo limpiar todo tan rápido!"
+
+# game/act3.rpy:284
+translate spanish vs_sebCE_dd766877:
+
+    # tt what aw drop "Zero thoughts spared for the victim here.."
+    tt what aw drop "Ni un pensamiento para la víctima, che..."
+
+# game/act3.rpy:530
+translate spanish b4fall_c49b69a0:
+
+    # tt aw neutral drop "The inspector is taking everyone back to the luxury box. \nWhew, that was a close one..."
+    tt aw neutral drop "La inspectora está llevando a todos de vuelta al palco VIP.\nUf, esa estuvo cerca..."
+
+# game/act3.rpy:534
+translate spanish b4fall_adf6ef85:
+
+    # lt smile "There. Now I'm dressed for the occasion. El Leopardo is on the case...!"
+    lt smile "Listo. Ahora sí estoy vestido para la ocasión. ¡El Leopardo está en el caso...!"
+
+# game/act3.rpy:756
+translate spanish ce1_48ffc057:
+
+    # en "Once again, I understand your concerns, inspector, but I simply cannot afford to cancel the event again."
+    en "Una vez más, entiendo sus preocupaciones, inspectora, pero simplemente no me puedo permitir cancelar el evento otra vez."
+
+# game/act3.rpy:789
+translate spanish ce1_74bd6d7c:
+
+    # l "El Leopardo is here to assist!" with flash
+    l "¡El Leopardo está aquí para ayudar!" with flash
+
+# game/act3.rpy:917
+translate spanish vs_sebCE2_cb5f220a:
+
+    # lt "Yeah, and I'm getting déjà vu too. Of a glaring contradiction, that is."
+    lt "Sí, y a mí también me da déjà vu. De una contradicción bastante obvia, digo."
+
+# game/act3.rpy:955
+translate spanish vs_sebCE2_34021e08:
+
+    # l neutral "What makes you so sure about that?"
+    l neutral "¿Qué te hace estar tan seguro de eso?"
+
+# game/act3.rpy:1018
+translate spanish vs_sebCE2_8fe1246d:
+
+    # lt think closed "I will when you stop contradicting yourself over and over." with flash
+    lt think closed "Lo haré cuando dejes de contradecirte una y otra vez." with flash
+
+# game/act3.rpy:1064
+translate spanish act3_continue2_05217ed6:
+
+    # l "...where he landed ultimately on the dirt track below, right where the body was found. Did I get that right?"
+    l "...donde terminó cayendo en la pista de tierra de abajo, justo donde encontraron el cuerpo. ¿Entendí bien?"
+
+# game/act3.rpy:1109
+translate spanish act3_continue2_2788c398:
+
+    # l "Luminol test." with flash
+    l "Prueba de luminol." with flash
+
+# game/act3.rpy:1129
+translate spanish act3_continue2_0e9d18b4:
+
+    # l "Allow me then: Vicente's blood was discovered at the derby's stables!" with flash
+    l "Permítame entonces: ¡la sangre de Vicente fue encontrada en las caballerizas del derby!" with flash
+
+# game/act3.rpy:1175
+translate spanish vs_sebCE_3_532894a2:
+
+    # l neutral right "So... you stand by your accusation."
+    l neutral right "Así que... mantenés tu acusación."
+
+# game/act3.rpy:1179
+translate spanish vs_sebCE_3_2f7646dc:
+
+    # lt eh what "It's been several errors."
+    lt eh what "Han sido varios errores."
+
+# game/act3.rpy:1180
+translate spanish vs_sebCE_3_3cb577c4:
+
+    # lt neutral right "Hm... nothing in particular seems wrong, but that's because he's skimming over the details."
+    lt neutral right "Hmm... nada en particular parece estar mal, pero es porque no está dando muchos detalles."
+
+# game/act3.rpy:1181
+translate spanish vs_sebCE_3_d640b4c2:
+
+    # lt neutral "I should press him and get a fuller picture of his version of events."
+    lt neutral "Debería presionarlo y sacar una versión más completa de su relato."
+
+# game/act3.rpy:1198
+translate spanish vs_sebCE_3_c936c6ef:
+
+    # l grin closed "Was that so hard?"
+    l grin closed "¿Eso fue tan difícil?"
+
+# game/act3.rpy:1210
+translate spanish vs_sebCE_3_df5a2ae4:
+
+    # l eh neutral "Why do you insist on calling m- on calling him that..?"
+    l eh neutral "¿Por qué insistís en llamarm- en llamarlo así...?"
+
+# game/act3.rpy:1213
+translate spanish vs_sebCE_3_d4495b1d:
+
+    # l eh neutral drop "Never mind. Moving on..."
+    l eh neutral drop "Deja. Sigamos..."
+
+# game/act3.rpy:1229
+translate spanish vs_sebCE_3_8a74f8a5:
+
+    # l neutral "Where did he get the bag from?"
+    l neutral "¿De dónde sacó la bolsa?"
+
+# game/act3.rpy:1232
+translate spanish vs_sebCE_3_5d37869a:
+
+    # lt eh what "Man. If drones started handing out crime tools like candy, we'd all be in big trouble."
+    lt eh what "Che. Si los drones empezaran a repartir herramientas de crimen como si fueran caramelos, estaríamos todos en un quilombo."
+
+# game/act3.rpy:1233
+translate spanish vs_sebCE_3_dc5a7e4f:
+
+    # lt neutral right "Speaking of trouble... it doesn't seem Sebastian has realized what it means to have used that method."
+    lt neutral right "Hablando de quilombos... no parece que Sebastián se haya dado cuenta de lo que implica haber usado ese método."
+
+# game/act3.rpy:1235
+translate spanish vs_sebCE_3_0b30bb6a:
+
+    # lt smile "At the very least, I know it's impossible for me to have done it. I just gotta prove it now!" with flash
+    lt smile "Por lo menos, sé que es imposible que yo lo haya hecho. ¡Ahora solo me falta probarlo!" with flash
+
+# game/act3.rpy:1247
+translate spanish vs_sebCE_3_9da87465:
+
+    # l neutral "How did he pull that off in a derby full of people?"
+    l neutral "¿Cómo se las arregló en un derby lleno de gente?"
+
+# game/act3.rpy:1248
+translate spanish vs_sebCE_3_2e82c4c1:
+
+    # l neutral right "I'd imagine Mr. Ortiz would risk being seen."
+    l neutral right "Me imagino que el señor Ortiz se arriesgaba a que lo vieran."
+
+# game/act3.rpy:1252
+translate spanish vs_sebCE_3_5c822d3e:
+
+    # l eh neutral "Then how did he do it?"
+    l eh neutral "¿Entonces cómo lo hizo?"
+
+# game/act3.rpy:1254
+translate spanish vs_sebCE_3_6d669281:
+
+    # lt closed "...people tend to give themselves away at times. This is one of them."
+    lt closed "...la gente tiende a delatarse a veces. Esta es una de ellas."
+
+# game/act3.rpy:1255
+translate spanish vs_sebCE_3_2ea62792:
+
+    # l smile "That sounds important. Revise your testimony, Mr. Castillo."
+    l smile "Eso suena importante. Revise su testimonio, señor Castillo."
+
+# game/act3.rpy:1273
+translate spanish vs_sebCE_wrong3_947f919e:
+
+    # l yell "Your testimony contradicts the evidence!"
+    l yell "¡Tú testimonio contradice la evidencia!"
+
+# game/act3.rpy:1276
+translate spanish vs_sebCE_wrong3_4a06892d:
+
+    # lt closed drop "Fuck!"
+    lt closed drop "¡Mierda!"
+
+# game/act3.rpy:1277
+translate spanish vs_sebCE_wrong3_11b11aa0:
+
+    # lt eh neutral drop "Ugh, that didn't go so well..."
+    lt eh neutral drop "Uf, eso no salió muy bien..."
+
+# game/act3.rpy:1326
+translate spanish act3_continue4_75981cb1:
+
+    # l "It was found inside the staff break room. At the bottom of their trash bin, to be precise." with flash
+    l "Fue encontrada dentro de la sala de descando del personal. En el fondo del tacho de basura, para ser precisos." with flash
+
+# game/act3.rpy:1360
+translate spanish act3_continue4_afe1725a:
+
+    # l "Which means only people working behind the scenes could have disposed of the bag there!" with flash
+    l "¡Lo que significa que solo la gente que trabaja detrás de escena podría haber tirado la bolsa ahí!" with flash
+
+# game/act3.rpy:1384
+translate spanish act3_continue4_94390419:
+
+    # l "I'm sure they'll have something very interesting to share with the rest of us!" with flash
+    l "¡Estoy seguro de que van a tener algo muy interesante para contarnos!" with flash
+
+# game/act3.rpy:1407
+translate spanish act3_continue4_3e517b59:
+
+    # l neutral "I knew it, so they truly played a part in this."
+    l neutral "Lo sabía, así que realmente tuvieron algo que ver en esto."
+
+# game/act3.rpy:1409
+translate spanish act3_continue4_737ffeb0:
+
+    # l yell "Then this means the culprit behind Vicente's murder is...!"
+    l yell "¡Entonces esto significa que el culpable del asesinato de Vicente es...!"
+
+# game/act3.rpy:1455
+translate spanish act3_continue5_2c22a103:
+
+    # l neutral "What do you mean, inspector?"
+    l neutral "¿Qué quiere decir, inspectora?"
+
+# game/act3.rpy:1463
+translate spanish act3_continue5_d1103ca4:
+
+    # l neutral drop "Really? Just them?"
+    l neutral drop "¿En serio? ¿Solo ellos?"
+
+# game/act3.rpy:1469
+translate spanish act3_continue5_1395b68c:
+
+    # l neutral right "Just to get this out of the way... What about robbery?"
+    l neutral right "Solo para descartarlo... ¿Y el robo?"
+
+# game/act3.rpy:1474
+translate spanish act3_continue5_c4c24fe9:
+
+    # l think closed "I see..."
+    l think closed "Ya veo..."
+
+# game/act3.rpy:1478
+translate spanish act3_continue5_767bdc41:
+
+    # l neutral "Something...? Does that mean you haven't settled on a suspect, inspector?"
+    l neutral "¿Algo...? ¿Eso significa que todavía no se decidió por un sospechoso, inspectora?"
+
+# game/act3.rpy:1486
+translate spanish act3_continue5_b8f85f9a:
+
+    # l neutral right "Hm. If you say so..."
+    l neutral right "Hmm. Si usted lo dice..."
+
+# game/act3.rpy:1593
+translate spanish bigCE_loop_41343ee1:
+
+    # l neutral "Does it really count as overseeing if you're doing it from up there?"
+    l neutral "¿Realmente cuenta como supervisar si lo hacés desde allá arriba?"
+
+# game/act3.rpy:1606
+translate spanish bigCE_loop_1293c037:
+
+    # l neutral drop "Huh... Is that true, inspector?"
+    l neutral drop "¿Ah...? ¿Eso es cierto, inspectora?"
+
+# game/act3.rpy:1609
+translate spanish bigCE_loop_e87b9ea0:
+
+    # lt eh what "Scary."
+    lt eh what "Qué miedo."
+
+# game/act3.rpy:1620
+translate spanish bigCE_loop_ed7ff119:
+
+    # l neutral "I've got two questions. Are you certain about the time? And why was Mr. Castillo there?"
+    l neutral "Tengo dos preguntas. ¿Está segura de la hora? ¿Y por qué estaba ahí el señor Castillo?"
+
+# game/act3.rpy:1625
+translate spanish bigCE_loop_b915f560:
+
+    # l think closed "Smart thinking, considering everything... Did he do anything in particular while he was with you?"
+    l think closed "Pensamiento inteligente, considerando todo... ¿Hizo algo en particular mientras estuvo con usted?"
+
+# game/act3.rpy:1641
+translate spanish bigCE_loop_b58d8185:
+
+    # l neutral "What did you have?"
+    l neutral "¿Qué tomaron?"
+
+# game/act3.rpy:1644
+translate spanish bigCE_loop_e1cf7ec2:
+
+    # l closed drop "No, that wasn't what I had in mind... Just carry on."
+    l closed drop "No, no era a eso a lo que me refería... Siga no más."
+
+# game/act3.rpy:1656
+translate spanish bigCE_loop_f0259a64:
+
+    # l neutral "Could you be a little more specific about the time...?"
+    l neutral "¿Podría ser un poco más específica con la hora...?"
+
+# game/act3.rpy:1659
+translate spanish bigCE_loop_6285c4e7:
+
+    # lt eh neutral drop "I'm just doing my job."
+    lt eh neutral drop "Solo estoy haciendo mi trabajo."
+
+# game/act3.rpy:1662
+translate spanish bigCE_loop_dfcd37f8:
+
+    # l neutral right "I suppose..."
+    l neutral right "Supongo..."
+
+# game/act3.rpy:1663
+translate spanish bigCE_loop_3baef9e6:
+
+    # l neutral "Would you mind if we played the recording? Just to be thorough."
+    l neutral "¿Le molestaría si escuchamos la grabación? Solo para ser minuciosos."
+
+# game/act3.rpy:1673
+translate spanish bigCE_loop_209bc46a:
+
+    # lt neutral right "I should make a note of this call."
+    lt neutral right "Debería anotar esta llamada."
+
+# game/act3.rpy:1686
+translate spanish bigCE_loop_3ad8e1d7:
+
+    # l neutral "Did you notice anything unusual while you were there?"
+    l neutral "¿Notó algo inusual mientras estuvo ahí?"
+
+# game/act3.rpy:1689
+translate spanish bigCE_loop_cd402758:
+
+    # l think closed "I see... and how long did you stay there for, again?"
+    l think closed "Ya veo... ¿y cuánto tiempo se quedaron ahí, nuevamente?"
+
+# game/act3.rpy:1702
+translate spanish bigCE_loop_781e4cba:
+
+    # l neutral "So you left together sometime around 10:24 AM... Were you together the entire time after that?"
+    l neutral "Así que se fueron juntos alrededor de las 10:24... ¿Estuvieron juntos todo el tiempo después de eso?"
+
+# game/act3.rpy:1722
+translate spanish bigCE_loop_8a929f02:
+
+    # l yell "You're absolutely certain about that, even knowing the body was reported at 10:42?"
+    l yell "¿Está absolutamente segura de eso, incluso sabiendo que el cuerpo fue reportado a las 10:42?"
+
+# game/act3.rpy:1729
+translate spanish bigCE_loop_f8f12567_1:
+
+    # r "Anyway, shit hit the fan less than 10 minutes later. We both left to see what all the commotion was about."
+    r "Total, el quilombo se armó menos de 10 minutos después. Los dos salimos a ver qué era todo ese alboroto."
+
+# game/act3.rpy:1741
+translate spanish bigCE_loop_1543b657:
+
+    # l neutral "And that's when you came across the body?"
+    l neutral "¿Y ahí fue cuando se toparon con el cuerpo?"
+
+# game/act3.rpy:1751
+translate spanish bigCE_loop_86bf0460:
+
+    # lt eh what "Those same professionals somehow managed to miss a bunch of crooks carrying a body around in broad daylight..."
+    lt eh what "Esos mismos profesionales de alguna forma se las arreglaron para no ver a un montón de matones cargando un cuerpo a plena luz del día..."
+
+# game/act3.rpy:1753
+translate spanish bigCE_loop_ea726b2e:
+
+    # lt neutral right "...Wait. When exactly did Renata say they left? Something's weird here..." with flash
+    lt neutral right "...Pará. ¿Cuándo exactamente dijo Renata que se fueron? Acá hay algo raro..." with flash
+
+# game/act3.rpy:1769
+translate spanish bigCE_loop_27991aba:
+
+    # l neutral "Since that was the last time he was seen alive, I have to ask... Did he seem any different than usual?"
+    l neutral "Ya que esa fue la última vez que lo vieron con vida, tengo que preguntar... ¿Parecía distinto a lo usual?"
+
+# game/act3.rpy:1785
+translate spanish bigCE_loop_db58940b:
+
+    # l neutral "Are you absolutely certain none of these things belong to you?"
+    l neutral "¿Está absolutamente seguro de que ninguna de estas cosas le pertenece?"
+
+# game/act3.rpy:1788
+translate spanish bigCE_loop_34f64275:
+
+    # l neutral drop "..."
+    l neutral drop "..."
+
+# game/act3.rpy:1805
+translate spanish bigCE_loop_7a2d269f:
+
+    # l neutral right "Can you remember anything distinctive about this man?"
+    l neutral right "¿Puede recordar algo distintivo de este hombre?"
+
+# game/act3.rpy:1811
+translate spanish bigCE_loop_c4c24fe9:
+
+    # l think closed "I see..."
+    l think closed "Ya veo..."
+
+# game/act3.rpy:1822
+translate spanish bigCE_loop_bddf8b9b:
+
+    # l neutral "How long did you stay there?"
+    l neutral "¿Cuánto tiempo se quedó ahí?"
+
+# game/act3.rpy:1825
+translate spanish bigCE_loop_4391e6c0:
+
+    # l closed "I see..."
+    l closed "Ya veo..."
+
+# game/act3.rpy:1837
+translate spanish bigCE_loop_4bbf35ed:
+
+    # l eh what "That's it? Can't you tell me a little more about what you were doing?"
+    l eh what "¿Eso es todo? ¿No puede contarme un poco más sobre lo que estaba haciendo?"
+
+# game/act3.rpy:1849
+translate spanish bigCE_loop_6c23ad9d:
+
+    # l neutral drop "Did you speak to any of the other jockeys, perhaps? Or...?"
+    l neutral drop "¿Habló con alguno de los otros jockeys, tal vez? ¿O...?"
+
+# game/act3.rpy:1852
+translate spanish bigCE_loop_731ad52f:
+
+    # lt eh neutral drop "Well, that was incredibly unhelpful."
+    lt eh neutral drop "Bueno, eso fue increíblemente inútil."
+
+# game/act3.rpy:1865
+translate spanish bigCE_loop_78e8e877:
+
+    # lt "Renata was at the café since 10 AM. She received a call from Esteban at 10:17 AM. They met at 10:24 AM at the cafe before heading off for the racetrack."
+    lt "Renata estuvo en el café desde las 10. Recibió una llamada de Esteban a las 10:17. Se encontraron a las 10:24 en el café antes de irse hacia la pista."
+
+# game/act3.rpy:1898
+translate spanish bigCE_loop_a22cf438:
+
+    # l "I think we've covered everything, inspector. We can move on."
+    l "Creo que ya cubrimos todo, inspectora. Podemos seguir."
+
+# game/act3.rpy:1903
+translate spanish bigCE_wrong_7483f62c:
+
+    # l yell "This piece of proof shows the hole in that statement!"
+    l yell "¡Esta prueba muestra el agujero en esa declaración!"
+
+# game/act3.rpy:1913
+translate spanish bigCE_wrong_39128d94:
+
+    # l smile "Are you sure? Maybe you have to check again."
+    l smile "¿Está seguro? Tal vez tenga que revisar de nuevo."
+
+# game/act3.rpy:1916
+translate spanish bigCE_wrong_a9ed9235:
+
+    # lt closed drop "Ugh... just tell me I was mistaken. So rude..."
+    lt closed drop "Uf... diganme que me equivoqué y listo. Qué mala onda..."
+
+# game/act3.rpy:1956
+translate spanish bigCE_Renata_f4987fc6:
+
+    # l "10:42 AM. You're off by eight minutes." with flash
+    l "10:42. Se equivoca por ocho minutos." with flash
+
+# game/act3.rpy:1972
+translate spanish bigCE_Renata_a74ec57c:
+
+    # lt closed "Her timing is clearly off, but she insists she's not mistaken..."
+    lt closed "Su horario claramente no cierra, pero insiste en que no se equivoca..."
+
+# game/act3.rpy:1973
+translate spanish bigCE_Renata_0b94b0cd:
+
+    # lt neutral right "Does she have a reason to lie? Or is there something else behind this discrepancy...?"
+    lt neutral right "¿Tiene algún motivo para mentir? ¿O hay algo más detrás de esta discrepancia...?"
+
+# game/act3.rpy:1974
+translate spanish bigCE_Renata_dd53ff07:
+
+    # lt neutral "I'll have to keep this in mind."
+    lt neutral "Voy a tener que tener esto en cuenta."
+
+# game/act3.rpy:2005
+translate spanish bigCE_Lucas_133bfc56:
+
+    # l "After all, these clothes were found inside your personal locker!" with flash
+    l "¡Después de todo, esta ropa fue encontrada dentro de su casillero personal!" with flash
+
+# game/act3.rpy:2024
+translate spanish bigCE_Lucas_fcffc3c3:
+
+    # l "I don't have anything against them, inspector..."
+    l "No tengo nada en contra de ellos, inspectora..."
+
+# game/act3.rpy:2048
+translate spanish bigCE_Lucas_092dfa06:
+
+    # me "...! Aren't these all the horses that collapsed before their races?" with flash
+    me "¡...! ¿No son todos estos los caballos que se desplomaron antes de sus carreras?" with flash
+
+# game/act3.rpy:2270
+translate spanish tr_lost_202a52b3:
+
+    # l "Even a quick online check of the race results confirms it. Every horse with a crossed-out entry lost after collapsing during its race."
+    l "Hasta una búsqueda rápida de los resultados de las carreras lo confirma. Cada caballo con la entrada tachada perdió después de desplomarse durante su carrera."
+
+# game/act3.rpy:2343
+translate spanish tr_moneygain_e4a9059e:
+
+    # l "It's an organized operation. {color=#FF0000}Someone is paying people to rig the races{/color}!"
+    l "Es una operación organizada. ¡{color=#FF0000}Alguien está pagando gente para arreglar las carreras{/color}!"
+
+# game/act3.rpy:2360
+translate spanish tr_rena_count_b80b954c:
+
+    # l "Haha... in all seriousness, insulting her in my mind won't give me a real answer."
+    l "Jaja... en serio, insultarla en mi cabeza no me va a dar una respuesta real."
+
+# game/act3.rpy:2372
+translate spanish tr_rena_off_7fb69e86:
+
+    # l "Her phone's time was off... but in what way?"
+    l "La hora de su celular estaba mal... ¿pero de qué forma?"
+
+# game/act3.rpy:2443
+translate spanish tr_rena_someone_f5ecf389:
+
+    # l "{color=#FF0000}Someone else tampered with her phone's clock...{/color}! That's it!" with flash
+    l "¡{color=#FF0000}Alguien más alteró el reloj de su celular...{/color}! ¡Eso es!" with flash
+
+# game/act3.rpy:2451
+translate spanish tr_rena_someone_7c4c9dc8:
+
+    # l "{color=#FF0000}Someone is being paid to sabotage the horses{/color} listed in the notebook and tried to frame Lucas for it..."
+    l "{color=#FF0000}Alguien está siendo pagado para sabotear a los caballos{/color} listados en la libreta e intentó inculpar a Lucas..."
+
+# game/act3.rpy:2452
+translate spanish tr_rena_someone_2e138eed:
+
+    # l "...and the time in {color=#FF0000}Renata's phone was tampered{/color} with without her knowledge!!"
+    l "...¡y la hora del {color=#FF0000}celular de Renata fue alterada{/color} sin que ella lo supiera!!"
+
+# game/act3.rpy:2460
+translate spanish act3_continue6_ed6e402c:
+
+    # lt neutral right "Most of them spent their time alone, so it's certainly difficult to verify or disprove their alibis..."
+    lt neutral right "La mayoría pasó el tiempo solo, así que es bastante difícil verificar o desmentir sus coartadas..."
+
+# game/act3.rpy:2461
+translate spanish act3_continue6_881072a9:
+
+    # lt closed drop "Nothing in particular stands out to me right now."
+    lt closed drop "Nada en particular me llama la atención ahora mismo."
+
+# game/act3.rpy:2470
+translate spanish act3_thoughtrouteComplete_a83cd6ba:
+
+    # lt think closed "..."
+    lt think closed "..."
+
+# game/act3.rpy:2475
+translate spanish act3_thoughtrouteComplete_4414a557:
+
+    # en "Ahem. I don't mean to interrupt your diligent efforts to bring this nefarious murderer to justice, inspector, but..."
+    en "Ejem. No pretendo interrumpir sus diligentes esfuerzos por llevar a este nefasto asesino ante la justicia, inspectora, pero..."
+
+# game/act3.rpy:2497
+translate spanish act3_thoughtrouteComplete_f86da4c7:
+
+    # me "Those are serious offenses. It's called obstruction of justice."
+    me "Esas son ofensas graves. Se llama obstrucción a la justicia."
+
+# game/act3.rpy:2507
+translate spanish act3_thoughtrouteComplete_fd83cb60:
+
+    # l grin shine "It's quite alright, inspector! For I, El Leopardo, have glimpsed the answers we've all been seeking!" with flash
+    l grin shine "¡Está perfectamente bien, inspectora! ¡Porque yo, El Leopardo, he vislumbrado las respuestas que todos buscamos!" with flash
+
+# game/act3.rpy:2522
+translate spanish act3_thoughtrouteComplete_b12c837a:
+
+    # lu "Who is it? Who killed Don Vicente!?"
+    lu "¿Quién es? ¿Quién mató a Don Vicente!?"
+
+# game/act3.rpy:2524
+translate spanish act3_thoughtrouteComplete_c97629ea:
+
+    # l neutral drop "Ah—"
+    l neutral drop "Ah—"
+
+# game/act3.rpy:2536
+translate spanish act3_thoughtrouteComplete_244a4c54:
+
+    # l closed "..."
+    l closed "..."
+
+# game/act3.rpy:2540
+translate spanish act3_thoughtrouteComplete_b6b6b849:
+
+    # lt closed drop "What a pickle. All I wanted to do was establish how the murder was carried out..."
+    lt closed drop "Qué embole. Todo lo que quería era establecer cómo se llevó a cabo el asesinato..."
+
+# game/act3.rpy:2542
+translate spanish act3_thoughtrouteComplete_41569f42:
+
+    # lt neutral right "But now everyone's waiting for an answer, and time is running out. I'll just have to take a shot in the dark and hope for the best."
+    lt neutral right "Pero ahora todos esperan una respuesta, y el tiempo se acaba. Voy a tener que tirarme a la pileta y esperar lo mejor."
+
+# game/act3.rpy:2544
+translate spanish act3_thoughtrouteComplete_de8db656:
+
+    # lt closed "Based on everything I've gathered, the culprit attacked Vicente in the stables..."
+    lt closed "Según todo lo que reuní, el culpable atacó a Vicente en los establos..."
+
+# game/act3.rpy:2546
+translate spanish act3_thoughtrouteComplete_7f62390f:
+
+    # lt neutral "...then stuffed his body into a bag and had it transported all the way to the top of the grandstands, where it was thrown over the railing."
+    lt neutral "...después metió el cuerpo en una bolsa y lo hizo transportar hasta lo alto de las tribunas, donde lo tiraron por encima de la baranda."
+
+# game/act3.rpy:2548
+translate spanish act3_thoughtrouteComplete_f67d9968:
+
+    # lt neutral right "Castillo's underlings were definitely involved, which means the possibility of accomplices can't be ruled out."
+    lt neutral right "Los subordinados de Castillo definitivamente estuvieron involucrados, lo que significa que no se puede descartar la posibilidad de cómplices."
+
+# game/act3.rpy:2550
+translate spanish act3_thoughtrouteComplete_6035d627:
+
+    # lt "Is there anyone else connected to the Castillos besides Renata...?"
+    lt "¿Hay alguien más conectado a los Castillo además de Renata...?"
+
+# game/act3.rpy:2552
+translate spanish act3_thoughtrouteComplete_677a637e:
+
+    # lt closed "Hmm..."
+    lt closed "Hmm..."
+
+# game/act3.rpy:2554
+translate spanish act3_thoughtrouteComplete_eac8ec57:
+
+    # lt neutral "The horse collapses, the clandestine betting, the motive for murder..."
+    lt neutral "Los caballos que se desploman, las apuestas clandestinas, el motivo del asesinato..."
+
+# game/act3.rpy:2558
+translate spanish act3_thoughtrouteComplete_4d14523d:
+
+    # l yell "The culprit is..."
+    l yell "El culpable es..."
+
+# game/act3.rpy:2619
+translate spanish choose_cata_f7386058:
+
+    # me "I'd like to know too. Why are you accussing her, out of all people?"
+    me "A mí también me gustaría saberlo. ¿Por qué la acusás a ella, de todas las personas?"
+
+# game/act3.rpy:2707
+translate spanish choose_cata_8e71baf3:
+
+    # me "A man is dead, and all you care about is some puny event-"
+    me "Hay un hombre muerto, y a usted solo le importa un evento cualquiera-"
+
+# game/act3.rpy:2745
+translate spanish choose_cata_702a9083:
+
+    # c "Parading around like that is far more suspicious than anything I have done...!"
+    c "¡Pasearse así es mucho más sospechoso que cualquier cosa que yo haya hecho...!"
+
+# game/act3.rpy:2746
+translate spanish choose_cata_78421c0b:
+
+    # lt think closed drop "D-Damn, I really pushed her buttons this time... multiple police officers manage to take her away, her shouts of complaints fading in the air."
+    lt think closed drop "L-La puta madre, esta vez sí la toqué el hueso... varios policías logran llevársela, mientras sus gritos de queja se van apagando en el aire."
+
+# game/act3.rpy:2753
+translate spanish choose_cata_10fd77d2:
+
+    # l "Obviously, I was fired, so I wasn't exactly allowed to stay at the derby."
+    l "Obviamente, me echaron, así que no exactamente me dejaban quedarme en el derby."
+
+# game/act3.rpy:2771
+translate spanish choose_rena_5c1907cc:
+
+    # l "Renata Vargas, you are the culprit!" with flash
+    l "¡Renata Vargas, usted es la culpable!" with flash
+
+# game/act3.rpy:2840
+translate spanish choose_rena_7ee6979b:
+
+    # me "That's probable cause in my book. You're under arrest, Ms. Vargas."
+    me "Eso es causa probable en mi libro. Está detenida, señorita Vargas."
+
+# game/act3.rpy:2845
+translate spanish choose_rena_567380b0:
+
+    # r "No! I'm not missing the Derby race over this crap!"
+    r "¡No! ¡No me voy a perder la carrera del Derby por esta mierda!"
+
+# game/act3.rpy:2848
+translate spanish choose_rena_98cf9b25:
+
+    # r "This is YOUR fault!"
+    r "¡Esto es CULPA TUYA!"
+
+# game/act3.rpy:2858
+translate spanish choose_rena_14ae11f3:
+
+    # lt "Medina and several officers step in to restrain Renata as I watch from the ground, holding my bruised face."
+    lt "Medina y varios oficiales intervienen para contener a Renata mientras yo miro desde el piso, agarrándome la cara magullada."
+
+# game/act3.rpy:2892
+translate spanish choose_rena_8e4ee371:
+
+    # l "The race wasn't stopped or postponed this time, though. Not with Lorenzo's wishes to push forward."
+    l "Aunque esta vez la carrera no se detuvo ni se postergó. No con el deseo de Lorenzo de seguir adelante."
+
+# game/act3.rpy:2955
+translate spanish choose_seba_d74a6ee2:
+
+    # l "Ooohh..."
+    l "Ooohh..."
+
+# game/act3.rpy:3094
+translate spanish choose_leo_6d8ce2f8:
+
+    # l "Wait, inspector! I'm not done with this case yet!"
+    l "¡Espere, inspectora! ¡Todavía no terminé con este caso!"
+
+# game/act3.rpy:3118
+translate spanish choose_med_33d47eac:
+
+    # l "It was none other than inspector Medina herself!" with flash
+    l "¡No fue otra que la propia inspectora Medina!" with flash
+
+# game/act3.rpy:3123
+translate spanish choose_med_ce9c0dcc:
+
+    # en "What!? The good inspector has been plotting to sabotage my glorious event through this senseless violence!?"
+    en "¡¿Qué?! ¿¡La buena inspectora ha estado conspirando para sabotear mi glorioso evento a través de esta violencia sin sentido!?"
+
+# game/act3.rpy:3131
+translate spanish choose_med_fe0081dd:
+
+    # l "Eh?"
+    l "¿Eh?"
+
+# game/act3.rpy:3169
+translate spanish choose_med_90895553:
+
+    # me "Oh, you're actually going there!? If you're going to accuse me of being some kind of corrupt cop who also happens to be a serial killer targeting random strangers,"
+    me "¡¿En serio vas por ese lado!? Si me vas a acusar de ser algún tipo de policía corrupta que además es una asesina serial que ataca a extraños al azar,"
+
+# game/act3.rpy:3170
+translate spanish choose_med_ccc96978:
+
+    # me "then you'd better have some damn good evidence!"
+    me "¡entonces más te vale tener evidencias de la puta madre!"
+
+# game/act3.rpy:3192
+translate spanish choose_med_6a3a16ce:
+
+    # l "The inspector will ensure El Leopardo stays inactive for good now that I've been detained again."
+    l "La inspectora se asegurará de que El Leopardo quede inactivo de una vez por todas ahora que me detuvieron de nuevo."
+
+# game/act3.rpy:3206
+translate spanish choose_enzo_33443110:
+
+    # l "It was Villareal! He's the mastermind behind this whole affair!" with flash
+    l "¡Fue Villareal! ¡Él es el cerebro detrás de todo este asunto!" with flash
+
+# game/act3.rpy:3235
+translate spanish choose_enzo_9a166557:
+
+    # en "I've been hounded by the inspector here practically nonstop! I haven't had a moment to myself, let alone an opportunity to attack anyone!"
+    en "¡La inspectora me estuvo persiguiendo prácticamente sin parar! ¡No tuve ni un momento para mí, y mucho menos una oportunidad para atacar a nadie!"
+
+# game/act3.rpy:3305
+translate spanish choose_thugs_73e42125:
+
+    # l "Until it didn't. Despite the inspector following that trail, nothing came out from it."
+    l "Hasta que no. A pesar de que la inspectora siguió esa pista, no salió nada de ahí."
+
+# game/act3.rpy:3320
+translate spanish choose_luc_61631bde:
+
+    # l "That's right, Lucas Mendoza!" with flash
+    l "¡Así es, Lucas Mendoza!" with flash
+
+# game/act3.rpy:3452
+translate spanish choose_luc_f4fa944d:
+
+    # l "If anything, I'd say that implicates you even further. You're blaming some non-existent man, and you even disguised yourself in those clothes!" with flash
+    l "Si algo, diría que eso lo implica todavía más. Está culpando a un hombre inexistente, ¡y hasta se disfrazó con esa ropa!" with flash
+
+# game/act3.rpy:3604
+translate spanish choose_este_e0b3df53:
+
+    # me "...!" with flash
+    me "¡...!" with flash
+
+# game/act3.rpy:3768
+translate spanish reconsider_f744d555:
+
+    # lt "Hold on, the whole reason I'm suspecting him instead of Renata is because she couldn't anticipate the call..."
+    lt "Pará, toda la razón por la que lo estoy sospechando a él en vez de a Renata es porque ella no pudo anticipar la llamada..."
+
+# game/act3.rpy:3771
+translate spanish reconsider_7019bb6a:
+
+    # lt "He's playing me, trying to confuse me! Focus, Tony!"
+    lt "¡Me está boludeando, tratando de confundirme! ¡Concentrate, Tony!"
+
+# game/act3.rpy:3774
+translate spanish reconsider_cd04b018:
+
+    # lt "Right now, I should..."
+    lt "Ahora mismo, debería..."
+
+# game/act3.rpy:3788
+translate spanish press_on_ce4493bf:
+
+    # e "Hmph. If you insist. But I'll be filing a formal complaint over this slander. With the inspector present, I expect it to be handled swiftly."
+    e "Hmph. Si insiste. Pero voy a presentar una queja formal por esta calumnia. Con la inspectora presente, espero que se resuelva rápido."
+
+# game/act3.rpy:3837
+translate spanish vs_estebanCE_b300a690:
+
+    # l yell "So you are making her take the fall for this…!?"
+    l yell "¡¿Así que la está haciendo cargar con el muerto por esto…!?"
+
+# game/act3.rpy:3853
+translate spanish vs_estebanCE_0b165b55:
+
+    # lt closed "...Painful? This is nothing but convenient for you. Pushing your sins onto others…"
+    lt closed "...¿Doloroso? Esto no es más que conveniente para usted. Empujar sus pecados sobre los demás…"
+
+# game/act3.rpy:3855
+translate spanish vs_estebanCE_276301a9:
+
+    # lt yell "I'll expose how rotten you really are!"
+    lt yell "¡Voy a exponer lo podrido que realmente es!"
+
+# game/act3.rpy:3872
+translate spanish vs_esteCE_1_76ae44f6:
+
+    # l neutral "A bad habit indeed. Your words, like smoke, will be carried away by the wind."
+    l neutral "Una mala costumbre, en efecto. Sus palabras, como el humo, se las llevará el viento."
+
+# game/act3.rpy:3885
+translate spanish vs_esteCE_1_786211f4:
+
+    # l yell "And what exactly would drive her to do that?"
+    l yell "¿Y qué exactamente la llevaría a hacer eso?"
+
+# game/act3.rpy:3888
+translate spanish vs_esteCE_1_c82cabbd:
+
+    # lt neutral "Reliable? More like arrogant."
+    lt neutral "¿Confiable? Más bien arrogante."
+
+# game/act3.rpy:3899
+translate spanish vs_esteCE_1_3deb02dc:
+
+    # l yell "Why didn't you immediately alert the police?"
+    l yell "¿Por qué no alertó a la policía de inmediato?"
+
+# game/act3.rpy:3905
+translate spanish vs_esteCE_1_e2d4c58d:
+
+    # l neutral "Yes." with flash
+    l neutral "Sí." with flash
+
+# game/act3.rpy:3907
+translate spanish vs_esteCE_1_bf5bc320:
+
+    # e "Oh? Then perhaps you are the cold-blooded type then..."
+    e "¿Oh? Entonces tal vez usted es del tipo de sangre fría..."
+
+# game/act3.rpy:3908
+translate spanish vs_esteCE_1_e239e975:
+
+    # lt closed "...I just want justice to be served. That's all."
+    lt closed "...Solo quiero que se haga justicia. Eso es todo."
+
+# game/act3.rpy:3936
+translate spanish vs_esteCE_1_67cb59db:
+
+    # lt neutral right "That's funny... I happen to think she did no such thing." with flash
+    lt neutral right "Qué gracioso... resulta que yo creo que ella no hizo tal cosa." with flash
+
+# game/act3.rpy:3947
+translate spanish vs_esteCE_1_d24643aa:
+
+    # l neutral "You say you've worked together for a long time. Didn't it strike you as strange that she would suddenly murder someone?"
+    l neutral "Dice que trabajaron juntos mucho tiempo. ¿No le pareció extraño que de repente asesinara a alguien?"
+
+# game/act3.rpy:3952
+translate spanish vs_esteCE_1_8ec1c52d:
+
+    # lt eh neutral "This guy..."
+    lt eh neutral "Este tipo..."
+
+# game/act3.rpy:3964
+translate spanish vs_esteCE_1_48e3fe31:
+
+    # l think closed "So you're saying Renata came up with that on the spot?"
+    l think closed "¿Entonces está diciendo que Renata se inventó eso ahí nomás?"
+
+# game/act3.rpy:3966
+translate spanish vs_esteCE_1_7e3dd7db:
+
+    # e "Rather than on the spot, she must have been mulling about it ever since I called."
+    e "Más que en el momento, debe haber estado rumiándolo desde que la llamé."
+
+# game/act3.rpy:3980
+translate spanish vs_esteCE_1_7c92ef59:
+
+    # l yell "That's it? You're willing to confess to being an accomplice to MURDER, and 'my apologies' is all you can say?"
+    l yell "¿Eso es todo? ¿Está dispuesto a confesar ser cómplice de un ASESINATO, y lo único que puede decir es 'mis disculpas'?"
+
+# game/act3.rpy:3983
+translate spanish vs_esteCE_1_a2c53976:
+
+    # lt neutral "Oh, the law would've let you slip free if they'd bought your little charade. That's why I'm here."
+    lt neutral "Oh, la ley lo habría dejado escapar si se tragaraban su teatrito. Por eso estoy acá."
+
+# game/act3.rpy:4004
+translate spanish vs_esteCE_WRONG_3931cfd4:
+
+    # l yell "Mr. Rojas, that statement doesn't hold water!"
+    l yell "¡Señor Rojas, esa declaración no se sostiene!"
+
+# game/act3.rpy:4007
+translate spanish vs_esteCE_WRONG_17611d2f:
+
+    # l closed drop "Uh, yes, I think I would like that..."
+    l closed drop "Eh, sí, creo que me gustaría eso..."
+
+# game/act3.rpy:4008
+translate spanish vs_esteCE_WRONG_55a51407:
+
+    # lt eh what "I messed that one up..."
+    lt eh what "La cagué con esa..."
+
+# game/act3.rpy:4028
+translate spanish vs_estebanCE2_c7ecf1c3:
+
+    # l "That's fascinating. It is true that the inspector established that Castillo's men were contacted by their boss to dispose of the body..."
+    l "Eso es fascinante. Es cierto que la inspectora estableció que los hombres de Castillo fueron contactados por su jefe para deshacerse del cuerpo..."
+
+# game/act3.rpy:4029
+translate spanish vs_estebanCE2_36728ce1:
+
+    # l "...which means the killer must have reached out to either them or Mr. Castillo."
+    l "...lo que significa que el asesino debió contactar a ellos o al señor Castillo."
+
+# game/act3.rpy:4059
+translate spanish vs_estebanCE2_ddcfc6ab:
+
+    # l "So why didn't she delete YOUR call from her history as well?" with flash
+    l "¿Entonces por qué no borró también SU llamada del historial?" with flash
+
+# game/act3.rpy:4124
+translate spanish provider_35170a9f:
+
+    # l "We can check with the phone providers for Ms. Vargas, Mr. Rojas and Mr. Castillo." with flash
+    l "Podemos chequear con las compañías telefónicas de la señorita Vargas, el señor Rojas y el señor Castillo." with flash
+
+# game/act3.rpy:4149
+translate spanish provider_ba0c6781:
+
+    # l neutral "What did they say?"
+    l neutral "¿Qué dijeron?"
+
+# game/act3.rpy:4229
+translate spanish provider_16e13dda:
+
+    # lt eh what "Uh-oh. I sense an immense amount of gaslighting coming our way."
+    lt eh what "Uh-oh. Siento que se viene una cantidad inmensa de gaslighting."
+
+# game/act3.rpy:4231
+translate spanish provider_5c342205:
+
+    # lt neutral drop "Should I cut him off now?"
+    lt neutral drop "¿Debería cortarlo ahora?"
+
+# game/act3.rpy:4241
+translate spanish lethimcook_20104f31:
+
+    # lt neutral right "I'm a believer that everyone deserves a fair chance to tell their side of the story..."
+    lt neutral right "Creo que todos merecen una oportunidad justa de contar su versión de la historia..."
+
+# game/act3.rpy:4242
+translate spanish lethimcook_965b3717:
+
+    # lt yell "...but if I let him keep lying his way out of this, we'll be here all day. I have to stop him now!"
+    lt yell "...¡pero si lo dejo seguir mintiendo para zafar, vamos a estar acá todo el día. Tengo que frenarlo ahora!"
+
+# game/act3.rpy:4308
+translate spanish da_cafe_be73f0c6:
+
+    # lt "He's right... I need to retrace my steps."
+    lt "Tiene razón... necesito volver sobre mis pasos."
+
+# game/act3.rpy:4333
+translate spanish da_phone_call_cf38778b:
+
+    # l "No. It was to establish YOUR alibi." with flash
+    l "No. Fue para establecer SU coartada." with flash
+
+# game/act3.rpy:4457
+translate spanish LastCE_Loop_66109508:
+
+    # l neutral "I'm not so sure about that. There are a number of reasons one can have to kill a man."
+    l neutral "No estoy tan seguro de eso. Hay un montón de razones por las que uno puede matar a un hombre."
+
+# game/act3.rpy:4470
+translate spanish LastCE_Loop_31891c03:
+
+    # l closed "I wouldn't say you have to hate him to have a reason to silence him."
+    l closed "No diría que hay que odiarlo para tener un motivo para silenciarlo."
+
+# game/act3.rpy:4473
+translate spanish LastCE_Loop_50f1a486:
+
+    # lt neutral "You know damn well what your reason is..."
+    lt neutral "Usted sabe muy bien cuál es su motivo..."
+
+# game/act3.rpy:4484
+translate spanish LastCE_Loop_22df078b:
+
+    # l think yell "So the idea of having less competition to increase your odds of winning only applies to Ms. Vargas and not you?"
+    l think yell "¿Así que la idea de tener menos competencia para aumentar sus chances de ganar solo aplica a la señorita Vargas y no a usted?"
+
+# game/act3.rpy:4489
+translate spanish LastCE_Loop_d75975ae:
+
+    # l neutral "And yet, her victories reflect on you too, don't they?"
+    l neutral "Y sin embargo, sus victorias también se reflejan en usted, ¿no?"
+
+# game/act3.rpy:4523
+translate spanish LastCE_Loop_b0f8961b:
+
+    # lt closed "Meddle with other trainers..."
+    lt closed "Meterse con otros entrenadores..."
+
+# game/act3.rpy:4534
+translate spanish food4horse_6bc845a9:
+
+    # lt eh what "Uh, no, I don't think food was mentioned once..."
+    lt eh what "Eh, no, no creo que se haya mencionado la comida ni una sola vez..."
+
+# game/act3.rpy:4535
+translate spanish food4horse_be42bf9f:
+
+    # lt closed drop "Not that it wouldn't be part of his duties as trainer."
+    lt closed drop "No es que no formara parte de sus deberes como entrenador."
+
+# game/act3.rpy:4536
+translate spanish food4horse_712bbcca:
+
+    # lt neutral right "But I don't think they'd kill him over the last bale of hay."
+    lt neutral right "Pero no creo que lo mataran por el último fardo de alfalfa."
+
+# game/act3.rpy:4539
+translate spanish prephorse_81a4cb5b:
+
+    # lt closed drop "Hmm... is that right?"
+    lt closed drop "Hmm... ¿será así?"
+
+# game/act3.rpy:4540
+translate spanish prephorse_43c6825c:
+
+    # lt neutral right "I have the feeling someone told me in their alibi what Vicente was up to..."
+    lt neutral right "Tengo la sensación de que alguien me contó en su coartada qué estaba haciendo Vicente..."
+
+# game/act3.rpy:4541
+translate spanish prephorse_42568164:
+
+    # lt neutral "I should check the Dossier."
+    lt neutral "Debería revisar el Dossier."
+
+# game/act3.rpy:4577
+translate spanish chasechase_34c286ee:
+
+    # l neutral right "People have killed for less. It isn't always about getting something from it."
+    l neutral right "La gente ha matado por menos. No siempre se trata de sacar algo de eso."
+
+# game/act3.rpy:4580
+translate spanish chasechase_bc3a6791:
+
+    # l yell "I'm saying that a lack of motive doesn't make you innocent."
+    l yell "Estoy diciendo que la falta de motivo no lo hace inocente."
+
+# game/act3.rpy:4583
+translate spanish chasechase_06c388a3:
+
+    # lt neutral "He's getting awfully worked up over a simple question..."
+    lt neutral "Se está poniendo muy nervioso por una simple pregunta..."
+
+# game/act3.rpy:4598
+translate spanish LastCE_WRONG_9ad72820:
+
+    # l yell "This proves your testimony wrong, Mr. Rojas!!"
+    l yell "¡Esto prueba que su testimonio es falso, señor Rojas!!"
+
+# game/act3.rpy:4601
+translate spanish LastCE_WRONG_86a4b214:
+
+    # l closed drop "Guh...!"
+    l closed drop "¡Guh...!"
+
+# game/act3.rpy:4602
+translate spanish LastCE_WRONG_a4c688a4:
+
+    # lt neutral drop "That was the wrong piece of evidence... Calm down, me. Let's try that!"
+    lt neutral drop "Esa fue la prueba equivocada... Calmado, yo. ¡Probemos de nuevo!"
+
+# game/act3.rpy:4644
+translate spanish LastCE_Continue_f184d8c2:
+
+    # l "He's the reason Mr. Ruiz came after YOU." with flash
+    l "Él es la razón por la que el señor Ruiz vino detrás de USTED." with flash
+
+# game/act3.rpy:4659
+translate spanish LastCE_Continue_4defac1c:
+
+    # lu "Why does the man that Don Vicente was following even matter...?"
+    lu "¿Por qué importa el hombre al que Don Vicente estaba siguiendo...?"
+
+# game/act3.rpy:4699
+translate spanish LastCE_Continue_3ed0fcd5:
+
+    # e "G-Give me a break! That wasn't me! Plus, why would would it so bad for the horse to like a hand, anyway...!?"
+    e "¡D-Dame un respiro! ¡Ese no fui yo! Además, ¿por qué sería tan malo que al caballo le guste una mano, igual...!?"
+
+# game/act3.rpy:4702
+translate spanish LastCE_Continue_66486d43:
+
+    # l "Because that's how someone's been sabotaging the horses." with flash
+    l "Porque así es como alguien ha estado saboteando a los caballos." with flash
+
+# game/act3.rpy:4705
+translate spanish LastCE_Continue_9f58eba6:
+
+    # e "!?"
+    e "¡!?"
+
+# game/act3.rpy:4708
+translate spanish LastCE_Continue_2ffe51aa:
+
+    # l "This medical report proves it, in fact. Halosodrin. Traces of this substance were found in the horses that fainted during races."
+    l "Este informe médico lo prueba, de hecho. Halosodrina. Se encontraron rastros de esta sustancia en los caballos que se desmayaron durante las carreras."
+
+# game/act3.rpy:4711
+translate spanish LastCE_Continue_dca526ad:
+
+    # l "The symptoms match what they went through... and this is the important part! Traces of Halosodrin were detected around their mouths!"
+    l "Los síntomas coinciden con lo que pasaron... ¡y esta es la parte importante! ¡Se detectaron rastros de Halosodrina alrededor de sus bocas!"
+
+# game/act3.rpy:4714
+translate spanish LastCE_Continue_9bb40329:
+
+    # l "That's why you were letting the horse lick your hand! You tricked it with salt or similar, and allowed it to poison himself!"
+    l "¡Por eso dejaba que el caballo le lamiera la mano! ¡Lo engañó con sal o algo parecido, y permitió que se envenenara solo!"
+
+# game/act3.rpy:4717
+translate spanish LastCE_Continue_62f908cb:
+
+    # e "Gnnnrk!!"
+    e "¡Gnnnrk!!"
+
+# game/act3.rpy:4724
+translate spanish LastCE_Continue_ba9573ea:
+
+    # l "But I can!" with flash
+    l "¡Pero yo sí puedo!" with flash
+
+# game/act3.rpy:4754
+translate spanish final_handwriting_ab9b967e:
+
+    # e "Hahaha... knock yourself out! You won't find a thing!"
+    e "Jajaja... ¡házte el gusto! ¡No vas a encontrar nada!"
+
+# game/act3.rpy:4762
+translate spanish final_list_a4ebabbd:
+
+    # e "How!? They aren't related to me at all! I sure as hell don't see Pícaro on it!"
+    e "¡¿Cómo!? ¡No tienen nada que ver conmigo! ¡Seguro que no veo a Pícaro en esa lista!"
+
+# game/act3.rpy:4775
+translate spanish final_prints_0131cd0b:
+
+    # l "Your fingerprints, Mr. Rojas!" with flash
+    l "¡Sus huellas dactilares, señor Rojas!" with flash
+
+# game/act3.rpy:4790
+translate spanish final_prints_111dcf87:
+
+    # me "Not to mention, traces of DNA will definitely turn up if you've worn those clothes more than once..."
+    me "Sin mencionar que definitivamente van a aparecer rastros de ADN si usó esa ropa más de una vez..."
+
+# game/act3.rpy:4819
+translate spanish final_prints_0ff0b9c7:
+
+    # l "The killer in this case... is none other than you, Esteban Rojas!" with flash
+    l "¡El asesino en este caso... no es otro que usted, Esteban Rojas!" with flash
+
+# game/act3.rpy:4963
+translate spanish Epilogue_de8e0693:
+
+    # l "If all you can think about is trampling others to win, then you're a failure! Both as a trainer and as a human being!" with flash
+    l "¡Si lo único que se le ocurre es pisotear a los demás para ganar, entonces es un fracaso! ¡Tanto como entrenador como ser humano!" with flash
+
+# game/act3.rpy:4974
+translate spanish Epilogue_d34810f0:
+
+    # l smile "It was not me, but the special effect the words of truth had on his soul, inspector!"
+    l smile "¡No fui yo, sino el efecto especial que las palabras de la verdad tuvieron en su alma, inspectora!"
+
+# game/act3.rpy:4980
+translate spanish Epilogue_2c2f18ed:
+
+    # me "Thank you, Leopardo."
+    me "Gracias, Leopardo."
+
+# game/act3.rpy:4982
+translate spanish Epilogue_d12fca07:
+
+    # lt neutral drop "Wow. Genuine gratitude from the inspector. That's rare..."
+    lt neutral drop "Wow. Gratitud genuina de la inspectora. Eso es raro..."
+
+# game/act3.rpy:4984
+translate spanish Epilogue_c90c4e54:
+
+    # l grin "...It is no trouble! I must now depart, for the next case awaits me!"
+    l grin "...¡No es molestia! ¡Debo partir ahora, pues el próximo caso me espera!"
+
+# game/act3.rpy:4986
+translate spanish Epilogue_8180e987:
+
+    # l grin shine "Farewell!"
+    l grin shine "¡Adiós!"
+
+# game/act3.rpy:4988
+translate spanish Epilogue_620d8600:
+
+    # lt smile "I salute everyone present, then run off until I'm out of sight, before heading back to the trainers' lockers to change into my normal clothes."
+    lt smile "Saludo a todos los presentes, después salgo corriendo hasta perderse de vista, antes de volver a los casilleros de los entrenadores a cambiarme a mi ropa normal."
+
+# game/act3.rpy:5000
+translate spanish Epilogue_5e6325d3:
+
+    # t grin "Hm? Masked guy? I don't know..."
+    t grin "¿Hm? ¿El tipo de la máscara? No sé..."
+
+# game/act3.rpy:5001
+translate spanish Epilogue_f3e36316:
+
+    # tt what drop "She's still calling me that...?"
+    tt what drop "¿Todavía me dice así...?"
+
+# game/act3.rpy:5019
+translate spanish Epilogue_6108659d:
+
+    # t aw neutral right "How's Lucero doing? Did a vet check him?"
+    t aw neutral right "¿Cómo está Lucero? ¿Lo revisó un veterinario?"
+
+# game/act3.rpy:5027
+translate spanish Epilogue_b70b5b14:
+
+    # t neutral drop "Wait... with Vicente gone, aren't you without a trainer?"
+    t neutral drop "Pará... con Vicente muerto, ¿no te quedaste sin entrenador?"
+
+# game/act3.rpy:5036
+translate spanish Epilogue_ec546ea1:
+
+    # t aw smile "..."
+    t aw smile "..."
+
+# game/act3.rpy:5055
+translate spanish Epilogue_3db95cee:
+
+    # t aha "It's nice to see everyone getting along."
+    t aha "Es lindo ver que todos se llevan bien."
+
+# game/act3.rpy:5063
+translate spanish Epilogue_24069f23:
+
+    # t aw smile "Yeah..."
+    t aw smile "Sí..."
+
+# game/act3.rpy:5064
+translate spanish Epilogue_23d80ed9:
+
+    # t neutral "..."
+    t neutral "..."
+
+# game/act3.rpy:5065
+translate spanish Epilogue_fe57f728:
+
+    # t det yell "Wait, my act? Wasn't, uh... wasn't that the guy you all saw appear out of nowhere and speak funny?"
+    t det yell "Pará, ¿mi actuación? ¿No era, eh... no era ese tipo que vieron aparecer de la nada y hablar raro?"
+
+# game/act3.rpy:5070
+translate spanish Epilogue_56adf031:
+
+    # t neutral drop "Catalina, I think you've got the wrong idea... that person wasn't—"
+    t neutral drop "Catalina, creo que te confundiste... esa persona no era—"
+
+# game/act3.rpy:5079
+translate spanish Epilogue_aa7b04ad:
+
+    # t aw neutral drop "......."
+    t aw neutral drop "......."
+
+# game/act3.rpy:5083
+translate spanish Epilogue_fed5387d:
+
+    # t aw neutral right "Ugh... thanks."
+    t aw neutral right "Uf... gracias."
+
+# game/act3.rpy:5088
+translate spanish Epilogue_dbd445d8:
+
+    # t what det drop "Oh, shut it. Don't you have a race to win?"
+    t what det drop "Ah, callate. ¿No tenés una carrera que ganar?"
+
+# game/act3.rpy:5094
+translate spanish Epilogue_280c5a7f:
+
+    # tt smile "I watch her start heading toward the starting gate, but she suddenly turns around to face me."
+    tt smile "La miro empezar a dirigirse hacia la puerta de largada, pero de repente se da vuelta para mirarme."
+
+# game/act3.rpy:5102
+translate spanish Epilogue_422aaf77:
+
+    # t det yell "...! Help you...? I mean, yes, coming right away!"
+    t det yell "¡...! ¿Ayudarte...? ¡Digo, sí, ya voy!"# TODO: Translation updated at 2026-12-08 01:48
+
+# game/act3.rpy:7
+translate spanish act3intro_84071348:
+
+    # tl "Razing Thunder Derby.\n Paddock. \n 11 AM."
+    tl "Derby Trueno Arrasador. \n 11 AM."
+
+# game/act3.rpy:72
+translate spanish act3intro_619132b5:
+
+    # en "Yes, I am aware that's your duty…! But see, the race is about to start soon…"
+    en "Sí, sé que es su deber…! Pero fíjese que la carrera arranca pronto..."
+
+# TODO: Translation updated at 2026-12-08 20:41
+
+# game/act3.rpy:16
+translate spanish act3intro_f92a7af3:
+
+    # tt "On the ground infront of the grandstands lay the body of Vicente Ruiz, whom I had just spoken with not long ago, blood seeping from his head."
+    tt "Tirado en el suelo frente a las tribunas yacía el cuerpo de Vicente Ruiz, con el que justo había hablado hace nada, con sangre manándole de la cabeza."

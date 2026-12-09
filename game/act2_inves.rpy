@@ -65,12 +65,12 @@ label act2_main_inves_maptravel_mode:
     $ dossier_tab_control = "map"
     call screen dossier_ui
     if aai_travel in aai_travel_done:
-        tt "I already went to [aai_travel.name]."
+        tt "I already went to [aai_travel.name!t]."
         jump act2_main_inves_maptravel_mode
     if aai_travel not in aai_travel_left:
-        tt "I don't have to do anything at [aai_travel.name]"
+        tt "I don't have to do anything at [aai_travel.name!t]"
         jump act2_main_inves_maptravel_mode
-    tt "I know! I'll visit [aai_travel.name] next!"
+    tt "I know! I'll visit [aai_travel.name!t] next!"
     $ dossier_tab_control = "evidence"
     if aai_travel == mp_stables: # locations jump table
         jump act2_stables_inves
@@ -401,7 +401,7 @@ label racetrack1_topic2:
         v "This isn't just a hobby, kid. It's a professional career. We can't exactly have Lucas compete in races on goodwill alone."
 
         show lu frown
-        lu "Cash prizes are usually help us keep things going, but..."
+        lu "Cash prizes usually help us keep things going, but..."
 
         show vi smile
         v "It would be a whole lot story with backing from a proper sponsor. But I say this kid will make it through, without or without one!"
@@ -471,7 +471,7 @@ label stables1_presenting:
     return
 
 label act2_stables_inves:
-    scene placeholder_stables with fade
+    scene placeholder_stables_act2 with fade
     stop music
     hide cata
     $ callonce("stables1")

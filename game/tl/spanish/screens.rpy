@@ -348,3 +348,11 @@ translate spanish strings:
     # game/screens.rpy:1110
     old "Start, Guide, B/Right Button"
     new "Inicio, Guía, Botón B/Derecha"
+# TODO: Translation updated at 2026-12-08 00:31
+
+translate spanish strings:
+
+    # game/screens.rpy:304
+    old "Demo"
+    new "Demo"
+

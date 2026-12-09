@@ -178,3 +178,28 @@ translate spanish strings:
     old "Reputation"
     new "Reputación"
 
+# TODO: Translation updated at 2026-12-08 00:31
+
+# game/CE.rpy:163
+translate spanish ce_penalty_8d2bf741:
+
+    # tlt "Ack... I made too many mistakes!"
+    tlt "Agh... cometí muchos errores!"
+
+# game/CE.rpy:165
+translate spanish ce_penalty_312701a3:
+
+    # tlt "I can't concentrate, at this rate, I'll never find the truth...!"
+    tlt "No me puedo concentrar, a este paso, jamás voy a encontrar la verdad...!"
+
+# game/CE.rpy:166
+translate spanish ce_penalty_f396c8cb:
+
+    # tlt "I can't give up...!"
+    tlt "No me puedo rendir...!"
+
+translate spanish strings:
+
+    # game/CE.rpy:170
+    old "{size=150}{color=#FF0000}Interrogation{/color}{/size}"
+    new "{size=150}{color=#FF0000}Interrogatorio{/color}{/size}"

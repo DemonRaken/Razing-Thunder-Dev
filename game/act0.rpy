@@ -60,7 +60,7 @@ label intro_start:
     return   
 
 label start:
-    jump start2
+    #jump start2
     call intro_start
     jump act1
     return
@@ -96,21 +96,62 @@ label start2:
 default is_demo = False
 
 label demo:
+    label demo_s0:
+        stop music fadeout 2.5
+        scene black
+        show tony smile
+        with fade
+        
+       
+        t "I'm Antonio Ortiz, a private eye who also takes on all kinds of odd jobs."
+        
+        show tony grin shine
+        t "When night falls, I fight crime as the masked ally of justice, El Leopardo...!"
+
+        show tony neutral right
+        t "While I was in the middle of following up on some leads, a famous jockey hired me to be her trainer— a requirement for participating in the Razing Thunder event."
+
+        show tony neutral closed
+        t "It's a prestigious yearly racing competition held at an equally extravagant derby venue bearing the same name."
+
+        show tony det neutral
+        t "But just as I was getting familiar with the place, I suddenly heard screams coming from somewhere in the distance..."
+        hide tony with dissolve
+
     #Super Summary Goes here of Act 1 & 2.
     $ is_demo = True
-    #Activate Super Cheats
-    call cheat_get_all_evidence
+    $ dossier.add(de_mask)
+    $ dossier.add(de_mate)
+    $ dossier.add(de_medicalreport)
+    $ dossier.add(dp_tony)
+    $ dossier.add(dp_chispa)
+    $ dossier.add(dp_catalina)
+    $ dossier.add(dp_renata)
+    $ dossier.add(dp_esteban)
+    $ dossier.add(dp_lucas)
+    $ dossier.add(dp_vicente)    
+    $ dossier.add(dp_medina)
+    $ dossier.add(dp_lorenzo)
     jump act3
     label demo_s1:
         lt "I explored every nook and cranny of the derby."
         lt "Sometime later, I began to wrap up my investigation..."
+        $ dossier.add(de_shovel)
+        $ dossier.add(de_blooddrops)
+        $ dossier.add(de_bodybag)
+        $ dossier.add(de_casualclothes)
+        $ dossier.add(de_notebook)
+        $ dossier.add(de_autopsy)
         
     call ce1
     label demo_s2:
         scene black
+        show leo yell
         with fade
-        l "The killer is... you!"
-        n "To be continued."
+
+        l "There's no doubt about it. The killer is...!"
+        hide leo with dissolve
+        n "To be continued..."
     call ending_sequence
     $ MainMenu(confirm=False)()      # return to main menu
     return
