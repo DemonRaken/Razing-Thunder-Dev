@@ -224,7 +224,7 @@ label ending_sequence:
 
     if not ending_skipped:
         pause 0.8
-        show text "Thank you for playing!":
+        show text _("Thank you for playing!"):
             xalign 0.5
             yalign 0.6
             alpha 0.0

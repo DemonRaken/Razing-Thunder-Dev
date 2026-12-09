@@ -10833,4 +10833,10 @@ translate spanish act3intro_619132b5:
 translate spanish act3intro_f92a7af3:
 
     # tt "On the ground infront of the grandstands lay the body of Vicente Ruiz, whom I had just spoken with not long ago, blood seeping from his head."
-    tt "Tirado en el suelo frente a las tribunas yacía el cuerpo de Vicente Ruiz, con el que justo había hablado hace nada, con sangre manándole de la cabeza."
+    tt "Tirado en el suelo frente a las tribunas yacía el cuerpo de Vicente Ruiz, con el que justo había hablado hace nada, con sangre manándole de la cabeza."# TODO: Translation updated at 2026-12-08 22:39
+
+translate spanish strings:
+
+    # game/act3.rpy:536
+    old "Do you want to do the investigation?"
+    new "¿Queres hacer la investigación?"

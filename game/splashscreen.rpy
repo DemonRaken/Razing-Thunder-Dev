@@ -1,5 +1,5 @@
-define author = "Raken"
-#define author = "Jeremías Bravo"
+#define author = "Raken"
+define author = "Jeremías Bravo"
 default persistent.chose_lang = False
 
 

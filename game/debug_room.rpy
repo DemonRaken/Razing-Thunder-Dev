@@ -175,25 +175,9 @@ style navigation_button:
     hover_sound "sfx/menu/coin2.ogg"
     activate_sound "sfx/menu/shell.ogg"   
 
-image deleteme_flicker_night:
-    "neighborhood 2 night light"
-    pause 0.1
-    "neighborhood 2 night"
-    pause 0.05
-    "neighborhood 2 night light"
-    pause 0.3
-    "neighborhood 2 night"
-    pause 0.08
-    "neighborhood 2 night light"
-    pause 0.15
-    "neighborhood 2 night"
-    pause 0.03
-    "neighborhood 2 night light"
-    pause 0.2
-    repeat 
 
 label deleteme:
-    scene deleteme_flicker_night
+    scene black
     tl "9:30 PM\nSome average Argentinian street\nwith poor electrical supply."
     show leo neutral
     $ renpy.notify("Whatever!")
@@ -245,3 +229,10 @@ label deleteme:
 
     scene sky night day
     return
+
+init python:
+    def ex_rem(ex, rem):
+        if ex in seen_once_labels:
+            renpy.jump(rem)
+        else:
+            seen_once_labels.append(ex)

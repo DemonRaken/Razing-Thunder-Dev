@@ -289,6 +289,7 @@ label racetrack1:
 
 
 label act2_inves_grandstands:
+    $ ex_rem("act2_inves_grandstands", "act2_inves_grandstands_re")
     tt neutral "I read this derby can accommodate about 100,000 people. It'll probably get a lot more crowded in a few hours, once the main event starts."
     return
 label act2_inves_grandstands_re:
@@ -297,6 +298,7 @@ label act2_inves_grandstands_re:
     return
 label act2_inves_luxurybox:
     # Luxury Box
+    $ ex_rem("act2_inves_luxurybox", "act2_inves_luxurybox_re")
     tt neutral closed "The luxury box. Us mortals who don't want to sell one of our kidneys are forbidden from entering."
     tt aw smile "A café, air conditioning, binoculars, an all-you-can-eat buffet, and an amazing view of the racetrack… Those VIP spectators have everything they could want."
     return
@@ -317,7 +319,9 @@ label act2_inves_monitor_re:
     return
         
 label racetrack1_presenting_mate:
-        show vi angry
+        show vi angry at slightright
+        show lu neutral at slightleft
+        with dissolve
         v "Gonna have to turn you down, Antonio. On Lucas' behalf, that is!"
         show vi smile
         v "Can't let the jockey drink something weird before the race. I'll take the hit."
@@ -626,7 +630,7 @@ label act2_lockers_inves:
             $ dossier_tab_control = "evidence"
             call screen dossier_ui
             if ce_object in [dp_leo, de_mate]:
-                call paddock1_presenting
+                call act2_generic_present_enzo_medina
                 
             else:
                 call act2_generic_present_enzo_medina

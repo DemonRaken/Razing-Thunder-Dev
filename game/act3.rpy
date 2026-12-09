@@ -534,7 +534,7 @@ label b4fall:
     lt smile "There. Now I'm dressed for the occasion. El Leopardo is on the case...!"
     if is_demo:
         call screen confirm(
-            message=("Do you want to do the investigation?"),
+            message=_("Do you want to do the investigation?"),
             yes_action=Jump("act3_main_inves"),
             no_action=Jump("demo_s1"))   
 

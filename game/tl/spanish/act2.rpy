@@ -155,7 +155,7 @@ translate spanish act2_885ef559:
 translate spanish act2_c6daf107:
 
     # t smile "Keep an eye on 'em for me, will you?"
-    t smile "Vigilalos por mí, ¿dale?"
+    t smile "Vigila por mí, ¿dale?"
 
 # game/act2.rpy:66
 translate spanish act2_43c3aec9:

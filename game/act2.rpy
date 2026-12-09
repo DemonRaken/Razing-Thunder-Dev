@@ -73,6 +73,8 @@ label act2:
 
     tt det neutral "The clandestine gambling, the mystery behind the collapsing horses… There's bound to be a clue out there!"
 
+    jump act2_main_inves
+
 label paddock1:
         scene placeholder_paddock 
         with fade
@@ -1237,4 +1239,5 @@ label parking:
             show tony det neutral at right
             with move
             # Act 2 End
+            $ aai_travel_done = []
             jump act3
